@@ -65,9 +65,11 @@ jobs:
             id=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["id"])' "$job")
             if [ -f "videos/$id/reel.mp4" ]; then continue; fi
             echo "::group::Render $id"
-            if ! bash pipeline/render.sh "$job"; then
+            mkdir -p "videos/$id"
+            if ! bash pipeline/render.sh "$job" > "videos/$id/render.log" 2>&1; then
+              tail -40 "videos/$id/render.log"
               echo "::error::Render failed for $id"
-              mkdir -p "videos/$id"; echo '{"ok": false, "error": "render failed"}' > "videos/$id/meta.json"
+              echo '{"ok": false, "error": "render failed, see render.log"}' > "videos/$id/meta.json"
               FAILED=1
             fi
             echo "::endgroup::"
