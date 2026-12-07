@@ -1,0 +1,8 @@
+{
+ "status": "partial",
+ "note": "Instagram scheduled 2026-12-07. Facebook and TikTok saved as drafts because the Buffer queue was full (10-post limit); convert them to scheduled when space frees up.",
+ "secure_url": "https://raw.githubusercontent.com/sandesh876/altmed-contents/733aa7f397a95a62718b92a1b36170d9e7a7e03e/videos/2026-12-10-post-accident-testing/reel.mp4",
+ "scheduled": {"instagram": "6b16cf9435ee36147d19ca6c"},
+ "drafts": {"facebook": "6b16cf9547b9bc0d1dd213f1", "tiktok": "6b16cf9547b9bc0d1dd21399"},
+ "due": {"facebook": "2026-12-10T10:00:00-05:00", "instagram": "2026-12-10T18:30:00-05:00", "tiktok": "2026-12-10T18:30:00-05:00"}
+}
