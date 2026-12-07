@@ -1,0 +1,5 @@
+node_modules/
+template/public/job/
+template/props.json
+.kokoro/
+__pycache__/
