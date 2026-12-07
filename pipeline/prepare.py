@@ -137,8 +137,25 @@ def pexels_by_id(vid):
     return files[0]["link"], f"Video: {v['user']['name']} / Pexels", v["id"]
 
 
+# How words should be SPOKEN (captions keep the normal spelling).
+SAY = [
+    (r"(?i)\baltmedfirst\.com\b", "Alt-Med first dot com"),
+    (r"(?i)\baltmed\b", "Alt-Med"),
+    (r"\bPWC\b", "Prince William County"),
+    (r"\bFMCSA\b", "F M C S A"),
+    (r"\bCDL\b", "C D L"),
+    (r"\bGLP-1\b", "G L P one"),
+]
+
+
+def spoken(text):
+    for pat, rep in SAY:
+        text = re.sub(pat, rep, text)
+    return text
+
+
 def tts(engine, text, voice, speed, dest):
-    s, sr = engine.create(text, voice=voice, speed=speed, lang="en-us")
+    s, sr = engine.create(spoken(text), voice=voice, speed=speed, lang="en-us")
     a = np.abs(s)
     idx = np.where(a > 0.01)[0]
     if len(idx):

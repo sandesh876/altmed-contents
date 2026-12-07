@@ -6,7 +6,7 @@ Daily educational shorts for Facebook, Instagram and TikTok, made from a job fil
 
 1. A daily Claude scheduled task researches a topic, picks free Unsplash photos, writes the script and captions, and commits `jobs/<id>.json`.
 2. The **Render videos** GitHub Action (`.github/workflows/render.yml`) runs on that push: it makes the voiceover (Kokoro TTS), downloads the photos, renders with Remotion (`template/`) and commits `videos/<id>/reel.mp4`, `cover.png` (frame 0, which is also the in-app thumbnail) and `meta.json` (loudness and duration checks).
-3. The task schedules the reel in Buffer using its public GitHub link, pinned to the render commit: `https://raw.githubusercontent.com/sandesh876/altmed-contents/<commit>/videos/<id>/reel.mp4`.
+3. The task schedules the reel in Buffer using its public GitHub link `https://raw.githubusercontent.com/sandesh876/altmed-contents/main/videos/<id>/reel.mp4`. Once every post of a video has been published, the daily task deletes its `reel.mp4`.
 
 Render locally: `KOKORO_DIR=<model dir> bash pipeline/render.sh jobs/<id>.json` (set `CHROME_PATH` to use an installed Chrome).
 
@@ -19,7 +19,7 @@ Render locally: `KOKORO_DIR=<model dir> bash pipeline/render.sh jobs/<id>.json` 
   "series": "Know your numbers",            // top label
   "steps": 0,                               // >0 shows a numbered tracker and step badges; 0 shows a pill label
   "source": "Source: CDC · General info, not medical advice",
-  "voice": "af_heart",                      // Kokoro voice. House voice: af_heart (female); alternate af_bella
+  "voice": "af_heart",                      // house voice: af_heart at speed 1.05. Spoken-word fixes ("Altmed" -> "Alt-Med") live in SAY in pipeline/prepare.py
   "speed": 1.05,
   "checklist": { "title": "...", "items": ["..."] },   // used by a scene with "graphic": "checklist"
   "scenes": [
