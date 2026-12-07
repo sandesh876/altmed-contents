@@ -19,7 +19,7 @@ Render locally: `KOKORO_DIR=<model dir> bash pipeline/render.sh jobs/<id>.json` 
   "series": "Know your numbers",            // top label
   "steps": 0,                               // >0 shows a numbered tracker and step badges; 0 shows a pill label
   "source": "Source: CDC · General info, not medical advice",
-  "voice": "af_heart",                      // Kokoro voice: af_heart, af_bella, af_nicole, am_michael, am_fenrir ...
+  "voice": "af_heart",                      // Kokoro voice. House voice: af_heart (female); alternate af_bella
   "speed": 1.05,
   "checklist": { "title": "...", "items": ["..."] },   // used by a scene with "graphic": "checklist"
   "scenes": [
