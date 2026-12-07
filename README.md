@@ -6,7 +6,7 @@ Daily educational shorts for Facebook, Instagram and TikTok, made from a job fil
 
 1. A daily Claude scheduled task researches a topic, picks free Unsplash photos, writes the script and captions, and commits `jobs/<id>.json`.
 2. The **Render videos** GitHub Action (`.github/workflows/render.yml`) runs on that push: it makes the voiceover (Kokoro TTS), downloads the photos, renders with Remotion (`template/`) and commits `videos/<id>/reel.mp4`, `cover.png` (frame 0, which is also the in-app thumbnail) and `meta.json` (loudness and duration checks).
-3. The task gets a public link for the reel (Cloudinary import of the GitHub raw URL) and schedules it in Buffer.
+3. The task schedules the reel in Buffer using its public GitHub link, pinned to the render commit: `https://raw.githubusercontent.com/sandesh876/altmed-contents/<commit>/videos/<id>/reel.mp4`.
 
 Render locally: `KOKORO_DIR=<model dir> bash pipeline/render.sh jobs/<id>.json` (set `CHROME_PATH` to use an installed Chrome).
 
@@ -27,7 +27,7 @@ Render locally: `KOKORO_DIR=<model dir> bash pipeline/render.sh jobs/<id>.json` 
       "l1": "5.7% on your A1C?", "l2": "That's prediabetes.",   // headline: line 1 white, line 2 accent
       "step": 1,                                               // only when steps > 0
       "vo": "Voiceover line for this scene.",                  // scene length = voice length + 0.55 s
-      "video": { "query": "doctor checking blood pressure" },        // Pexels stock clip (needs PEXELS_API_KEY secret); or {"pexels_id": 123}; or {"url": "<direct .mp4>", "credit": "..."}
+      "video": { "query": "doctor checking blood pressure" },        // stock clip by search: Pixabay (PIXABAY_API_KEY secret), then Pexels (PEXELS_API_KEY); or {"pexels_id": 123}; or {"url": "<direct .mp4>", "credit": "..."}
       "image": { "url": "https://images.unsplash.com/...", "credit": "Photo: Name / Unsplash", "focus": "50% 40%" },   // photo; also the fallback if no clip is found
       "chips":  [{ "text": "Normal: under 5.7%", "cue": "normal", "tone": "green" }],   // tone: white | accent | green | red
       "big":    { "text": "5.7%", "sub": "prediabetes starts here", "cue": "prediabetes" },
@@ -44,5 +44,5 @@ Render locally: `KOKORO_DIR=<model dir> bash pipeline/render.sh jobs/<id>.json` 
 
 `cue` = the word in the scene's voiceover where the overlay appears (or give `"at"` in seconds). The first scene shows its headline fully at frame 0, so the payoff is on screen before anyone scrolls.
 
-Clips: Pexels (free for commercial use; credit shown anyway). The render picks the first portrait HD clip for the scene's query, never reusing a clip within a video, and slows it (down to 0.5×) if it is shorter than the scene. `videos/<id>/sheet.jpg` (a frame every 1.5 s) and `clips.json` show what was picked.
+Clips: Pixabay or Pexels (free stock video; credit shown on screen). The render picks the first portrait HD clip for the scene's query, never reusing a clip within a video, and slows it (down to 0.5×) if it is shorter than the scene. `videos/<id>/sheet.jpg` (a frame every 1.5 s) and `clips.json` show what was picked.
 Photos: Unsplash (free for commercial use; credit shown on the photo). Music: generated per video by `pipeline/music.py` (original, no licence needed). Voice: AI (label posts as AI-generated where the platform asks).

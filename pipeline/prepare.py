@@ -87,6 +87,39 @@ def pexels_pick(query, min_seconds, used):
     return None
 
 
+def pixabay_pick(query, min_seconds, used):
+    """Search Pixabay videos; return (url, credit, id) or None."""
+    key = os.environ.get("PIXABAY_API_KEY")
+    if not key:
+        return None
+    from urllib.parse import quote
+    url = f"https://pixabay.com/api/videos/?key={key}&q={quote(query[:100])}&per_page=30&safesearch=true&video_type=film"
+    try:
+        data = json.load(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "altmed-contents-render/1.0"}), timeout=30))
+    except Exception as e:
+        print("pixabay search failed:", e, file=sys.stderr)
+        return None
+    best = None
+    for h in data.get("hits", []):
+        if h["id"] in used or h.get("duration", 0) < min(min_seconds * 0.6, 6):
+            continue
+        vids = h.get("videos", {})
+        for size in ("medium", "small"):
+            f = vids.get(size) or {}
+            if f.get("url") and f.get("width"):
+                portrait = f["height"] > f["width"]
+                score = (0 if portrait else 1, -h.get("likes", 0))
+                if best is None or score < best[0]:
+                    best = (score, f["url"], f"Video: {h.get('user', 'Pixabay')} / Pixabay", h["id"])
+                break
+        if best and best[0][0] == 0:
+            break
+    if not best:
+        return None
+    used.add(best[3])
+    return best[1], best[2], best[3]
+
+
 def pexels_by_id(vid):
     key = os.environ.get("PEXELS_API_KEY")
     if not key:
@@ -137,7 +170,7 @@ def main(job_path):
                 elif v.get("pexels_id"):
                     clip = pexels_by_id(v["pexels_id"])
                 elif v.get("query"):
-                    clip = pexels_pick(v["query"], seconds, used_clips)
+                    clip = pixabay_pick(v["query"], seconds, used_clips) or pexels_pick(v["query"], seconds, used_clips)
             except Exception as e:
                 print(f"scene {i}: video lookup failed: {e}", file=sys.stderr)
                 clip = None

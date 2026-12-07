@@ -59,6 +59,7 @@ jobs:
         env:
           KOKORO_DIR: ${{ github.workspace }}/.kokoro
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: |
           set -e
           FAILED=0
