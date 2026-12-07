@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-08-strep-or-virus",
+ "date": "2026-12-08",
+ "pillar": "Everyday health / before your visit",
+ "theme": "teal",
+ "series": "Sore throat season",
+ "steps": 0,
+ "source": "Source: CDC · MedlinePlus · General info, not medical advice",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "scenes": [
+  {
+   "l1": "Sore throat + cough?",
+   "l2": "Probably not strep.",
+   "vo": "Sore throat with a cough or runny nose? The CDC says that points to a virus, not strep.",
+   "image": {
+    "url": "https://images.unsplash.com/photo-1584541010075-1bf0cbe59b70?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
+    "credit": "Photo: Annie Spratt / Unsplash"
+   },
+   "stamp": {
+    "text": "Likely a virus",
+    "cue": "virus",
+    "tone": "accent"
+   }
+  },
+  {
+   "l1": "Strep looks different:",
+   "l2": "fast and painful.",
+   "vo": "Strep often starts quickly, with fever, pain when swallowing and red, swollen tonsils.",
+   "video": {
+    "query": "woman sore throat touching neck"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1737098150410-a82d4950ef16?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
+    "credit": "Photo: Maria Kovalets / Unsplash"
+   },
+   "chips": [
+    {
+     "text": "Fever",
+     "cue": "fever",
+     "tone": "red"
+    },
+    {
+     "text": "Pain when swallowing",
+     "cue": "swallowing",
+     "tone": "red"
+    },
+    {
+     "text": "Swollen tonsils",
+     "cue": "tonsils",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "l1": "Not sure which?",
+   "l2": "A quick test tells.",
+   "vo": "Most sore throats are caused by viruses. A quick test shows whether it's strep.",
+   "video": {
+    "query": "sick woman blanket couch tea"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1640087974611-8a510e0c45e2?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
+    "credit": "Photo: Julian Bock / Unsplash"
+   },
+   "bubble": {
+    "text": "Is it strep?",
+    "cue": "test"
+   }
+  },
+  {
+   "l1": "Rapid strep test:",
+   "l2": "one throat swab.",
+   "vo": "A rapid strep test uses one throat swab, and results can come in ten to twenty minutes.",
+   "video": {
+    "query": "doctor examining patient throat"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1631815589170-38f2132410e6?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
+    "credit": "Photo: CDC / Unsplash"
+   },
+   "big": {
+    "text": "10–20 MIN",
+    "sub": "rapid strep results",
+    "cue": "ten"
+   }
+  },
+  {
+   "l1": "Have strep?",
+   "l2": "Stay home until...",
+   "vo": "With strep, stay home until your fever is gone and you've had antibiotics for at least 12 to 24 hours.",
+   "video": {
+    "query": "woman resting on sofa with mug"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1767020990349-5be7b9e262c9?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
+    "credit": "Photo: Brooke Balentine / Unsplash"
+   },
+   "chips": [
+    {
+     "text": "No fever",
+     "cue": "fever",
+     "tone": "green"
+    },
+    {
+     "text": "12–24 hrs on antibiotics",
+     "cue": "antibiotics",
+     "tone": "green"
+    }
+   ]
+  }
+ ],
+ "end": {
+  "l1": "Sore throat?",
+  "l2": "Walk in, get checked.",
+  "cta": "Walk-ins welcome",
+  "vo": "Altmed Medical Center in Manassas. Walk-ins welcome, weekdays nine to five."
+ },
+ "post": {
+  "facebook": "Sore throat with a cough or runny nose? The CDC says that usually points to a virus, not strep.\n\nWhat strep more often looks like (CDC):\n• Sore throat that starts fast\n• Fever and pain when swallowing\n• Red, swollen tonsils, sometimes with white patches\n\nYou can't be sure by symptoms alone. A rapid strep test is one throat swab, with results in about 10–20 minutes (MedlinePlus). If it is strep, the CDC says stay home until the fever is gone and you've had antibiotics for at least 12–24 hours.\n\nSore throat in Manassas or Prince William County? Walk in to Altmed Medical Center, Mon–Fri 9–5. Call (703) 361-4357 or book at altmedfirst.com.\n\nShare this with a parent dealing with sore throat season.\n\n#StrepThroat #SoreThroat #ManassasVA #PrinceWilliamCounty #AltmedMedicalCenter",
+  "instagram": "Sore throat + cough? Probably a virus, not strep (CDC). 🤒\n\nSave this for sore throat season:\nStrep signs: fast start, fever, painful swallowing, swollen tonsils · Rapid strep test = 1 swab, results in ~10–20 min · Strep? Home until fever-free + 12–24 hrs on antibiotics.\n\nWalk-in urgent care in Manassas, VA for Prince William County at Altmed Medical Center.\n\n#StrepThroat #SoreThroat #UrgentCare #ManassasVA #AltmedMedicalCenter",
+  "tiktok": "Sore throat with a cough? Here's when it's probably not strep. #StrepThroat #SoreThroat #UrgentCare #ManassasVA #AltmedMedicalCenter",
+  "tiktok_title": "Is my sore throat strep or a virus?",
+  "first_comment": "Cough or no cough: which one did your last sore throat have? 👇 Walk-ins welcome at Altmed Medical Center, 8551 Rixlew Lane, Manassas · (703) 361-4357",
+  "google_business": "Sore throat season is here. According to the CDC, most sore throats are caused by viruses, and a cough or runny nose points to a virus rather than strep. Strep throat more often starts quickly with fever, pain when swallowing and red, swollen tonsils. Symptoms alone can't confirm it: a rapid strep test uses a single throat swab, with results in about 10 to 20 minutes. Altmed Medical Center in Manassas welcomes walk-ins Monday to Friday, 9 AM to 5 PM. Call (703) 361-4357.",
+  "sources": [
+   "https://www.cdc.gov/group-a-strep/about/strep-throat.html",
+   "https://www.cdc.gov/group-a-strep/testing/index.html",
+   "https://medlineplus.gov/lab-tests/strep-a-test/"
+  ]
+ },
+ "rev": 2
+}
