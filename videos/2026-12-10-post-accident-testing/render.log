@@ -1,0 +1,19 @@
+[0;93m2026-12-07 15:20:55.823603678 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+clip keys: PIXABAY set / PEXELS missing
+pixabay: searching 'truck highway night'
+pixabay: 50 hits for 'truck highway night'
+pixabay: picked 388379 tags='highway, traffic, road, transport, truck, cars, night, transportation, travel, lights, vehicles, motorway'
+pixabay: searching 'tow truck'
+pixabay: 50 hits for 'tow truck'
+pixabay: picked 247587 tags='aerial view, asphalt, auto transport, autostrada, bridge, car, drive, drone view, european, highway, intersection, junction, lane, motorway, road, speed, technology, town, traffic, traffic circle, traffic junction, transportation, truck, vehicle, vertical'
+pixabay: searching 'breathalyzer'
+pixabay: 0 hits for 'breathalyzer'
+scene 2: no clip, using fallback image
+pixabay: searching 'urine sample laboratory'
+pixabay: 50 hits for 'urine sample laboratory'
+pixabay: picked 197483 tags='sample, laboratory, quality, science, medicine, chemistry, liquid, yellow'
+pixabay: searching 'truck driver'
+pixabay: 50 hits for 'truck driver'
+pixabay: picked 15321 tags='highway, road, landscape, asphalt, truck driver, travel, transport, rent a car, truck, paving, track, sky'
+{"id": "2026-12-10-post-accident-testing", "seconds": 37.4, "scenes": 5}
+checks -18.7 37.5 True
