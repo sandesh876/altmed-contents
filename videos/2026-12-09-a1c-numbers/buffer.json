@@ -1,7 +1,8 @@
 {
- "status": "draft",
- "note": "Created as drafts during the pipeline test on 2026-12-07. The daily task converts these to scheduled posts (step 8).",
- "secure_url": "https://res.cloudinary.com/feaupk8e/video/upload/v1796654667/altmed-reels/2026-12-09-a1c-numbers.mp4",
- "drafts": {"facebook": "6b16c66fd4e0b52ed98f48e6", "instagram": "6b16c66ed4e0b52ed98f489b", "tiktok": "6b16c6641aabade460d273a7"},
+ "status": "scheduled",
+ "secure_url": "https://raw.githubusercontent.com/sandesh876/altmed-contents/main/videos/2026-12-09-a1c-numbers/reel.mp4",
+ "scheduled": {"facebook": "6b16d4c54eb18e4ff963474e", "instagram": "6b16d4cdc6a419312f107a06", "tiktok": "6b16d4cec6a419312f107bd1"},
+ "drafts": {},
+ "stale_drafts_to_delete_by_hand": ["6b16c66fd4e0b52ed98f48e6", "6b16c66ed4e0b52ed98f489b", "6b16c6641aabade460d273a7"],
  "due": {"facebook": "2026-12-09T10:00:00-05:00", "instagram": "2026-12-09T18:30:00-05:00", "tiktok": "2026-12-09T18:30:00-05:00"}
 }
