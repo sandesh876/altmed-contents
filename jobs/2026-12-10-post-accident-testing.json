@@ -6,7 +6,7 @@
  "series": "Fleet fix",
  "steps": 0,
  "source": "FMCSA · 49 CFR 382.303 · General info, not legal advice",
- "voice": "am_michael",
+ "voice": "af_heart",
  "speed": 1.05,
  "scenes": [
   {
@@ -124,5 +124,5 @@
    "https://csp.colorado.gov/sites/csp/files/documents/Post%20Crash%20Testing%20Requirements.pdf"
   ]
  },
- "rev": 5
+ "rev": 6
 }
