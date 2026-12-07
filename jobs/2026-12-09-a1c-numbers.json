@@ -95,9 +95,6 @@
    "bubble": {
     "text": "Can I get an A1C test today?",
     "cue": "younger"
-   },
-   "video": {
-    "query": "doctor patient"
    }
   }
  ],
@@ -118,5 +115,5 @@
    "https://www.cdc.gov/diabetes/diabetes-testing/prediabetes-a1c-test.html"
   ]
  },
- "rev": 4
+ "rev": 5
 }
