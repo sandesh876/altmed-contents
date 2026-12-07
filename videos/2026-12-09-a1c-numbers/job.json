@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-09-a1c-numbers",
+ "date": "2026-12-09",
+ "pillar": "Weight and metabolic health",
+ "theme": "plum",
+ "series": "Know your numbers",
+ "steps": 0,
+ "source": "Source: CDC, Prediabetes and the A1C test · General info, not medical advice",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "scenes": [
+  {
+   "l1": "5.7% on your A1C?",
+   "l2": "That's prediabetes.",
+   "vo": "5.7 on your A1C? That's where prediabetes starts.",
+   "image": {
+    "url": "https://images.unsplash.com/photo-1684156486280-ff59f07fc5bb?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
+    "credit": "Photo: Sweet Life / Unsplash",
+    "focus": "50% 45%"
+   },
+   "big": {
+    "text": "5.7%",
+    "sub": "prediabetes starts here",
+    "cue": "prediabetes"
+   }
+  },
+  {
+   "l1": "Under 5.7%",
+   "l2": "is normal.",
+   "vo": "Under 5.7 percent is in the normal range.",
+   "image": {
+    "url": "https://images.unsplash.com/photo-1618666185697-b4aabeedd8bb?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
+    "credit": "Photo: Nick Kimel / Unsplash"
+   },
+   "chips": [
+    {
+     "text": "Normal: under 5.7%",
+     "cue": "normal",
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "l1": "5.7% to 6.4%",
+   "l2": "is prediabetes.",
+   "vo": "5.7 to 6.4 is prediabetes. It often has no clear symptoms.",
+   "image": {
+    "url": "https://images.unsplash.com/photo-1639772823849-6efbd173043c?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
+    "credit": "Photo: Akram Huseyn / Unsplash"
+   },
+   "chips": [
+    {
+     "text": "Prediabetes: 5.7% to 6.4%",
+     "cue": "prediabetes",
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "l1": "6.5% or higher",
+   "l2": "means diabetes.",
+   "vo": "6.5 or higher is in the diabetes range.",
+   "image": {
+    "url": "https://images.unsplash.com/photo-1639772823849-6efbd173043c?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
+    "credit": "Photo: Akram Huseyn / Unsplash",
+    "focus": "50% 70%"
+   },
+   "stamp": {
+    "text": "Diabetes range",
+    "cue": "diabetes",
+    "tone": "red"
+   }
+  },
+  {
+   "l1": "Over 45?",
+   "l2": "Ask for an A1C.",
+   "vo": "CDC says get tested if you're over 45, or younger with risk factors like extra weight.",
+   "image": {
+    "url": "https://images.unsplash.com/photo-1659989693434-727c2b1b8367?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
+    "credit": "Photo: Nate Johnston / Unsplash",
+    "focus": "50% 35%"
+   },
+   "bubble": {
+    "text": "Can I get an A1C test today?",
+    "cue": "younger"
+   }
+  }
+ ],
+ "end": {
+  "l1": "Know your number.",
+  "l2": "Ask for an A1C.",
+  "cta": "Walk-ins welcome",
+  "vo": "Altmed Medical Center, in Manassas. Walk-ins welcome."
+ },
+ "post": {
+  "facebook": "5.7% on your A1C? That's where prediabetes starts.\n\nThe A1C ranges, from the CDC:\n• Under 5.7%: normal\n• 5.7% to 6.4%: prediabetes\n• 6.5% or higher: diabetes range\n\nCDC suggests an A1C test if you're over 45, or younger with risk factors like extra weight.\n\nAltmed Medical Center in Manassas offers lab tests, including A1C, with walk-ins welcome Monday to Friday, 9 AM to 5 PM. Call (703) 361-4357 or book at altmedfirst.com.\n\nShare this with someone who's never checked their number.\n\n#Prediabetes #A1C #ManassasVA #PrinceWilliamCounty #AltmedMedicalCenter",
+  "instagram": "5.7% on your A1C? That's where prediabetes starts. 📊\n\nSave this so you know what your number means:\nUnder 5.7% = normal · 5.7–6.4% = prediabetes · 6.5%+ = diabetes range (CDC)\n\nOver 45, or younger with risk factors? Ask for an A1C. Lab tests at Altmed Medical Center in Manassas, VA.\n\n#Prediabetes #A1C #BloodSugar #ManassasVA #AltmedMedicalCenter",
+  "tiktok": "What does your A1C number mean? 5.7% is where prediabetes starts. #Prediabetes #A1C #BloodSugar #ManassasVA #AltmedMedicalCenter",
+  "tiktok_title": "What your A1C number means",
+  "first_comment": "Do you know your A1C number? Drop a 👍 if you've had it checked this year. Lab tests at Altmed Medical Center, 8551 Rixlew Lane, Manassas · (703) 361-4357",
+  "google_business": "Know your A1C number? Under 5.7% is normal, 5.7% to 6.4% is prediabetes, and 6.5% or higher is in the diabetes range (CDC). If you're over 45, or younger with risk factors, ask about an A1C test. Walk-ins welcome Monday to Friday, 9 AM to 5 PM at Altmed Medical Center in Manassas.",
+  "sources": [
+   "https://www.cdc.gov/diabetes/diabetes-testing/prediabetes-a1c-test.html"
+  ]
+ },
+ "rev": 2
+}
