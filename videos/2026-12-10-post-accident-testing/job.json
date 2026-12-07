@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-10-post-accident-testing",
+ "date": "2026-12-10",
+ "pillar": "Employer compliance",
+ "theme": "charcoal",
+ "series": "Fleet fix",
+ "steps": 0,
+ "source": "FMCSA · 49 CFR 382.303 · General info, not legal advice",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "scenes": [
+  {
+   "l1": "Fatal crash?",
+   "l2": "Test. Every time.",
+   "vo": "If a crash with your truck involves a death, DOT post-accident testing is always required.",
+   "video": {
+    "query": "truck highway night"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1788370538342-b28c755cf61b?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
+    "credit": "Photo: Martin Galko / Unsplash"
+   },
+   "stamp": {
+    "text": "Always test",
+    "cue": "always",
+    "tone": "red"
+   }
+  },
+  {
+   "l1": "Injury or tow-away?",
+   "l2": "Test if cited.",
+   "vo": "If someone is treated away from the scene, or a vehicle is towed, test when the driver gets a citation.",
+   "video": {
+    "query": "tow truck accident"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1698705223931-5a8e3a8b29bc?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
+    "credit": "Photo: Ibrahim guetar / Unsplash"
+   },
+   "chips": [
+    {
+     "text": "Injury treated away",
+     "cue": "treated"
+    },
+    {
+     "text": "Vehicle towed",
+     "cue": "towed"
+    },
+    {
+     "text": "+ driver cited",
+     "cue": "citation",
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "l1": "Alcohol test:",
+   "l2": "8-hour cut-off.",
+   "vo": "Alcohol tests should happen within two hours. After eight hours, stop trying and document why.",
+   "video": {
+    "query": "police car lights night"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1504846257989-a76209d9d2ac?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
+    "credit": "Photo: Taylor / Unsplash"
+   },
+   "big": {
+    "text": "8 HRS",
+    "sub": "alcohol test cut-off",
+    "cue": "eight"
+   }
+  },
+  {
+   "l1": "Drug test:",
+   "l2": "32-hour cut-off.",
+   "vo": "Drug tests must be done within 32 hours of the crash.",
+   "video": {
+    "query": "laboratory urine sample test"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1639772823849-6efbd173043c?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
+    "credit": "Photo: Akram Huseyn / Unsplash"
+   },
+   "big": {
+    "text": "32 HRS",
+    "sub": "drug test cut-off",
+    "cue": "32"
+   }
+  },
+  {
+   "l1": "Driver must",
+   "l2": "stay available.",
+   "vo": "The driver has to stay available for testing, or it can count as a refusal.",
+   "video": {
+    "query": "truck driver"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1574757974346-45bae947d89a?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
+    "credit": "Photo: Mitchell Luo / Unsplash"
+   },
+   "stamp": {
+    "text": "Refusal risk",
+    "cue": "refusal",
+    "tone": "red"
+   }
+  }
+ ],
+ "end": {
+  "l1": "Post-accident test?",
+  "l2": "Call us first.",
+  "cta": "(703) 361-4357",
+  "vo": "Altmed Medical Center in Manassas. DOT drug and alcohol testing for local fleets."
+ },
+ "post": {
+  "facebook": "Fatal crash? DOT post-accident testing is always required.\n\nThe FMCSA rule (49 CFR 382.303), in plain English:\n• Fatality: test, every time\n• Injury treated away from the scene, or a vehicle towed: test if the driver is cited\n• Alcohol: within 2 hours; stop after 8 hours and document why\n• Drugs: within 32 hours\n• The driver must stay available, or it can count as a refusal\n\nRunning a fleet in Manassas or Prince William County? Altmed Medical Center does DOT drug and alcohol testing for local employers. Call (703) 361-4357 or visit altmedfirst.com.\n\nSave this for your safety manager.\n\n#DOTCompliance #FleetSafety #DrugTesting #ManassasVA #AltmedMedicalCenter",
+  "instagram": "Fatal crash? DOT post-accident testing is always required. 🚛\n\nSave this for your fleet:\nInjury or tow-away + citation = test · Alcohol: stop after 8 hrs · Drugs: within 32 hrs (FMCSA 382.303)\n\nDOT drug and alcohol testing for Manassas and Prince William County employers at Altmed Medical Center.\n\n#DOTCompliance #FleetSafety #TruckingLife #ManassasVA #AltmedMedicalCenter",
+  "tiktok": "When does DOT require a post-accident drug test? The 8 and 32 hour rules. #DOTCompliance #Trucking #DrugTesting #ManassasVA #AltmedMedicalCenter",
+  "tiktok_title": "DOT post-accident testing rules",
+  "first_comment": "Fleet owners: does your team know the 8 and 32 hour cut-offs? Tag your safety manager. DOT testing at Altmed Medical Center, 8551 Rixlew Lane, Manassas · (703) 361-4357",
+  "google_business": "Truck crash? FMCSA rules (49 CFR 382.303) require post-accident testing after any fatality, and after an injury treated away from the scene or a tow-away when the driver is cited. Alcohol tests should happen within 2 hours (stop after 8), drug tests within 32 hours. Altmed Medical Center in Manassas provides DOT drug and alcohol testing for local employers. Call (703) 361-4357.",
+  "sources": [
+   "https://www.fmcsa.dot.gov/regulations/drug-alcohol-testing/commercial-motor-vehicle-operator-involved-accident-which",
+   "https://secure.iot.in.gov/spd/files/5b_DOT_CDL_Post_Accident.pdf",
+   "https://csp.colorado.gov/sites/csp/files/documents/Post%20Crash%20Testing%20Requirements.pdf"
+  ]
+ },
+ "rev": 3
+}
