@@ -1,0 +1,6 @@
+clip keys: PIXABAY set / PEXELS missing
+pixabay: searching 'man walking in park'
+pixabay: 50 hits for 'man walking in park'
+pixabay: picked 177081 tags='man, alone, walking, hiking, morning, fog, national park, netherlands, drenthe, dwingelderveld, nature, scenic, landscape'
+{"id": "2026-12-09-waist-size", "seconds": 30.1, "scenes": 5}
+checks -18.5 30.2 True
