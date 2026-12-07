@@ -1,0 +1,55 @@
+# Daily video playbook: Altmed Medical Center
+
+The daily scheduled task follows this file. Edit it here to change how videos are made; the task reads the latest version every run.
+
+**Goal (Mina's words):** grow the social presence, with proper hooks, higher audience retention, and more comments and shares; analyse weekly progress and improve reach and followers.
+**Audience:** people in Manassas, Manassas Park, Bristow, Gainesville, Centreville, Woodbridge and Prince William County, Virginia. All times are US Eastern (America/New_York).
+**Brand:** always "Altmed Medical Center" (never "AltMed"). Brand hashtag #AltmedMedicalCenter. 8551 Rixlew Lane, Manassas, VA 20109 · (703) 361-4357 · altmedfirst.com · walk-ins welcome Mon–Fri 9 AM–5 PM. Services: https://altmedfirst.com/services.
+
+## Schedule (one video a day, 7 days)
+
+| Day | Pillar | Theme |
+| --- | --- | --- |
+| Mon | DOT driver explainer | dot |
+| Tue | Everyday health / before your visit | teal |
+| Wed | Weight and metabolic health | plum |
+| Thu | Employer compliance (drug testing, random pools, fleet, workers' comp) | charcoal |
+| Fri | Trust and people (why Altmed, clinic FAQ, what a visit is like) | teal |
+| Sat | Seasonal or everyday health | teal |
+| Sun | DOT / CDL driver | dot |
+
+Post times (Eastern): **Facebook 10:00 AM · Instagram Reel 6:30 PM · TikTok 6:30 PM**. Eastern offset is -05:00 until 2027-03-14, then -04:00 until 2027-11-07.
+`ops/weekly-plan.md`, if present, may swap topics within a pillar.
+
+## Steps for each run (build TOMORROW's video)
+
+0. **Setup.** Repo is cloned. Tomorrow = the next calendar day in America/New_York. If `jobs/<tomorrow>-*.json` already exists, skip to step 5 for that job (don't make a second video).
+1. **Learn from data.** Buffer org `6b117114f5faa2233385b645`; channels Facebook `6b1171758541f09ecb2fede1`, Instagram `6b1171a68541f09ecb2fefa3`, TikTok `6b1172318541f09ecb2ff49b`. Pull the last 14 days with `list_posts` (`includeMetrics: true`, status sent). Watch time and shares are the main signals, then saves and comments. Append 2–4 dated lines to `ops/insights.md`: what worked and what to change. On Mondays also write `ops/weekly-plan.md` (3–5 concrete changes and 3 topic ideas for the week).
+2. **Pick the topic.** Use tomorrow's pillar, a service from altmedfirst.com/services, and what locals search now. Check Google autocomplete / People also ask with WebSearch, e.g. "<topic> Manassas", "<topic> near me", "do I need ... for DOT physical". Use Semrush keyword data only if it has API units. Favour questions people actually ask, plus seasonal hooks and observance days. Never repeat a topic or hook from the last 30 rows of `ops/history.csv`.
+3. **Research and write.** Every fact comes from CDC, MedlinePlus, FMCSA/DOT, NIH, FDA or another official source. Open the page (WebFetch) and keep its URL. No diagnosis, no dosing, no individual advice, no guarantees, no before/after weight claims, no prices unless on altmedfirst.com. Addiction topics: blog and search only, not this video series.
+   - **Hook:** the payoff is in scene 1's headline (frame 0 is the cover): a number, a yes/no answer or a surprising fact, plus a local or personal angle ("DOT physical next week?").
+   - **Format follows the topic.** A real step-by-step process gets `steps` = its true count with step badges. A single rule, myth vs fact (`stamp`), a number reveal (`big`), a question someone asks (`bubble`), a checklist (`graphic: checklist`, good for saves) or a quote from an official source (`graphic: quote`) get `steps: 0`. Use 3–7 scenes, 20–45 s total. One idea per scene, VO lines of 6–16 words.
+   - Vary the layout, voice (`af_heart`, `af_bella`, `af_nicole`, `am_michael`) and overlays day to day.
+   - Photos: Unsplash connector only (free licence). `search_photos` with `plus: none`, `content_filter: high`, portrait. One photo per scene, relevant to the line, no recognisable patient-looking close-ups implying a diagnosis. Call `download_asset` for each photo used. Use `urls.regular` (append `&w=1080` if missing) and credit "Photo: <name> / Unsplash". Never use Getty or Shutterstock (paid).
+4. **Write the job** `jobs/<tomorrow>-<slug>.json` in the format in `README.md`, including the `post` block:
+   - `facebook`: 80–150 words, the answer in the first line, a short list, a local line (Manassas / Prince William County), phone + "book at altmedfirst.com", a share prompt, max 5 hashtags.
+   - `instagram`: answer first, "save this" line, a keyword-rich local line, max 5 hashtags.
+   - `tiktok`: one line + max 5 hashtags. `tiktok_title`: max 60 characters, searchable phrasing.
+   - `first_comment`: a question that invites replies + address/phone (Mina pins it by hand; Buffer's plan can't auto-comment).
+   - `google_business`: 60–120 words, no hashtags (Mina posts it by hand).
+   - `sources`: the URLs used.
+   - Hashtags: 1–2 topic, 1–2 local (#ManassasVA, #PrinceWilliamCounty, #NorthernVirginia, #NoVA), plus #AltmedMedicalCenter. No more than 5.
+   Then commit and push to `main`. This starts the **Render videos** GitHub Action.
+5. **Wait for the render.** Poll every 30 s, for up to 15 min: `git pull`, until `videos/<id>/meta.json` exists. If `ok` is false, read `videos/<id>/render.log`, fix the job (often a bad image URL: swap the photo), delete `videos/<id>/` and push again, once. If it still fails, report and stop.
+   Look at `videos/<id>/cover.png`. If headline text is cut off or overlaps, shorten `l1`/`l2` and re-render once.
+6. **Host.** Cloudinary `upload-asset`: `file` = `https://raw.githubusercontent.com/sandesh876/altmed-contents/main/videos/<id>/reel.mp4`, `resource_type: video`, `folder: altmed-reels`, `public_id: <id>`, `overwrite: true`. Use the returned `secure_url`.
+7. **Quality gate.** Schedule only if ALL are true: meta.json ok; every fact traced to a source in `post.sources`; captions use "Altmed Medical Center" and max 5 hashtags; nothing from the "No ..." list in step 3. Otherwise create the posts as drafts (`saveToDraft: true`) and say why in step 9.
+8. **Schedule in Buffer.** First `list_posts` status scheduled: the plan allows 10 scheduled posts, so if 3 more would exceed it, schedule Instagram, then TikTok, then Facebook as far as fits and leave the rest as drafts.
+   If `videos/<id>/buffer.json` lists existing draft IDs for this job, convert them with `edit_post` (`postId`, `mode: customScheduled`, `dueAt`) instead of creating new posts. Otherwise `create_post` with `schedulingType: automatic`, `mode: customScheduled`, the video asset (`url` = secure_url, `metadata.thumbnailOffset: 0`) and:
+   - Facebook: `metadata.facebook.type: "reel"`, text = post.facebook, dueAt tomorrow 10:00 Eastern.
+   - Instagram: `metadata.instagram: {type: "reel", shouldShareToFeed: true, isAiGenerated: true}`, text = post.instagram, dueAt 18:30 Eastern.
+   - TikTok: `metadata.tiktok: {title: post.tiktok_title, isAiGenerated: true}`, text = post.tiktok, dueAt 18:30 Eastern.
+   Do not set firstComment (the free plan rejects it). Check each result's status is `scheduled`. If one is refused, retry once, then save it as a draft. Never publish now. Never touch posts this job didn't create.
+   Write `videos/<id>/buffer.json` (post IDs, status, dueAt, secure_url). Append a row to `ops/history.csv`: `date,pillar,theme,topic,hook,format,seconds,voice,id`. Commit and push.
+9. **Report** with SendUserMessage (if available) in under 100 words: tomorrow's topic and hook, format and length, one line on what the data showed, and either "Scheduled: Facebook 10 AM, Instagram + TikTok 6:30 PM Eastern" or what was drafted and why. Add the first comment to pin and the Google Business text to post by hand. Send `videos/<id>/cover.png` and `reel.mp4` with SendUserFile.
+   If something blocked the run (connector gone, render failing twice, push refused), say exactly what in one message.

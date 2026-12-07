@@ -1,0 +1,7 @@
+{
+ "status": "draft",
+ "note": "Created as drafts during the pipeline test on 2026-12-07. The daily task converts these to scheduled posts (step 8).",
+ "secure_url": "https://res.cloudinary.com/feaupk8e/video/upload/v1796654667/altmed-reels/2026-12-09-a1c-numbers.mp4",
+ "drafts": {"facebook": "6b16c66fd4e0b52ed98f48e6", "instagram": "6b16c66ed4e0b52ed98f489b", "tiktok": "6b16c6641aabade460d273a7"},
+ "due": {"facebook": "2026-12-09T10:00:00-05:00", "instagram": "2026-12-09T18:30:00-05:00", "tiktok": "2026-12-09T18:30:00-05:00"}
+}
