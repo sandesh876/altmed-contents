@@ -1,9 +1,0 @@
-[0;93m2026-12-07 15:07:16.107228796 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-clip keys: PIXABAY missing / PEXELS missing
-scene 0: no clip, using fallback image
-scene 1: no clip, using fallback image
-scene 2: no clip, using fallback image
-scene 3: no clip, using fallback image
-scene 4: no clip, using fallback image
-{"id": "2026-12-10-post-accident-testing", "seconds": 37.4, "scenes": 5}
-checks -18.7 37.5 True
