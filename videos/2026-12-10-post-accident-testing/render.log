@@ -1,0 +1,7 @@
+scene 0: no clip, using fallback image
+scene 1: no clip, using fallback image
+scene 2: no clip, using fallback image
+scene 3: no clip, using fallback image
+scene 4: no clip, using fallback image
+{"id": "2026-12-10-post-accident-testing", "seconds": 37.4, "scenes": 5}
+checks -18.7 37.5 True
