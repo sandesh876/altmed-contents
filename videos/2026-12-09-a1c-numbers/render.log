@@ -1,4 +1,4 @@
-[0;93m2026-12-07 15:40:34.774275948 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-07 15:43:22.019363982 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 clip keys: PIXABAY set / PEXELS missing
 pixabay: searching 'blood sugar test'
 pixabay: 50 hits for 'blood sugar test'
@@ -12,8 +12,5 @@ pixabay: picked 197483 tags='sample, laboratory, quality, science, medicine, che
 pixabay: searching 'laboratory test tube'
 pixabay: 50 hits for 'laboratory test tube'
 pixabay: picked 76395 tags='laboratory, test, tube, chemistry, hospital, research, medical, health, analysis, chemical, treatment, liquid, diagnosis, medicine'
-pixabay: searching 'doctor patient'
-pixabay: 50 hits for 'doctor patient'
-pixabay: picked 49808 tags='female doctor, hospital, doctor, nurse, clinic, female, medical, healthcare, health, woman, patient'
 {"id": "2026-12-09-a1c-numbers", "seconds": 28.4, "scenes": 5}
 checks -18.3 28.5 True
