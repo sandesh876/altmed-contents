@@ -58,6 +58,7 @@ jobs:
       - name: Render new jobs
         env:
           KOKORO_DIR: ${{ github.workspace }}/.kokoro
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: |
           set -e
           FAILED=0

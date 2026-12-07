@@ -54,6 +54,50 @@ def fetch(url, dest):
         f.write(r.read())
 
 
+def probe_duration(path):
+    import subprocess
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path], capture_output=True, text=True).stdout.strip()
+    return float(out or 0)
+
+
+def pexels_pick(query, min_seconds, used):
+    """Search Pexels for a portrait clip; return (url, credit, id) or None."""
+    key = os.environ.get("PEXELS_API_KEY")
+    if not key:
+        return None
+    from urllib.parse import quote
+    for orient in ("portrait", ""):
+        url = f"https://api.pexels.com/videos/search?query={quote(query)}&per_page=20&size=medium" + (f"&orientation={orient}" if orient else "")
+        req = urllib.request.Request(url, headers={"Authorization": key, "User-Agent": "altmed-contents-render/1.0"})
+        try:
+            data = json.load(urllib.request.urlopen(req, timeout=30))
+        except Exception as e:
+            print("pexels search failed:", e, file=sys.stderr)
+            return None
+        for v in data.get("videos", []):
+            if v["id"] in used or v.get("duration", 0) < min(min_seconds * 0.6, 6):
+                continue
+            files = [f for f in v.get("video_files", []) if f.get("file_type") == "video/mp4" and f.get("width") and f.get("height")]
+            files = [f for f in files if 540 <= min(f["width"], f["height"]) <= 1440]
+            if not files:
+                continue
+            files.sort(key=lambda f: (f["height"] < f["width"], abs(min(f["width"], f["height"]) - 1080)))
+            used.add(v["id"])
+            return files[0]["link"], f"Video: {v['user']['name']} / Pexels", v["id"]
+    return None
+
+
+def pexels_by_id(vid):
+    key = os.environ.get("PEXELS_API_KEY")
+    if not key:
+        return None
+    req = urllib.request.Request(f"https://api.pexels.com/videos/videos/{vid}", headers={"Authorization": key, "User-Agent": "altmed-contents-render/1.0"})
+    v = json.load(urllib.request.urlopen(req, timeout=30))
+    files = [f for f in v.get("video_files", []) if f.get("file_type") == "video/mp4" and f.get("width")]
+    files.sort(key=lambda f: (f["height"] < f["width"], abs(min(f["width"], f["height"]) - 1080)))
+    return files[0]["link"], f"Video: {v['user']['name']} / Pexels", v["id"]
+
+
 def tts(engine, text, voice, speed, dest):
     s, sr = engine.create(text, voice=voice, speed=speed, lang="en-us")
     a = np.abs(s)
@@ -74,15 +118,43 @@ def main(job_path):
     speed = float(job.get("speed", 1.05))
 
     scenes = []
+    used_clips, clips_log = set(), []
     for i, sc in enumerate(job["scenes"]):
-        out = {k: v for k, v in sc.items() if k not in ("vo", "image", "chips", "stamp", "big", "bubble", "minSeconds")}
+        out = {k: v for k, v in sc.items() if k not in ("vo", "image", "video", "chips", "stamp", "big", "bubble", "minSeconds")}
         vo_text = sc.get("vo", "")
         vo_dur = 0.0
         if vo_text:
             f = f"job/vo{i}.wav"
             vo_dur = tts(engine, vo_text, voice, speed, os.path.join(PUB, f))
             out["vo"] = {"text": vo_text, "file": f, "dur": vo_dur}
-        if sc.get("image"):
+        seconds = round(max(float(sc.get("minSeconds", 2.2)), vo_dur + 0.55), 2)
+        clip = None
+        if sc.get("video"):
+            v = sc["video"]
+            try:
+                if v.get("url"):
+                    clip = (v["url"], v.get("credit", ""), None)
+                elif v.get("pexels_id"):
+                    clip = pexels_by_id(v["pexels_id"])
+                elif v.get("query"):
+                    clip = pexels_pick(v["query"], seconds, used_clips)
+            except Exception as e:
+                print(f"scene {i}: video lookup failed: {e}", file=sys.stderr)
+                clip = None
+            if clip:
+                f = f"job/clip{i}.mp4"
+                fetch(clip[0], os.path.join(PUB, f))
+                d = probe_duration(os.path.join(PUB, f)) - float(v.get("start", 0))
+                rate = max(0.5, min(1.0, d / seconds)) if d > 0 else 1.0
+                out["image"] = {"file": f, "credit": v.get("credit") or clip[1], "focus": v.get("focus", "50% 50%"),
+                                "video": True, "rate": round(rate, 3), "start": float(v.get("start", 0))}
+                clips_log.append({"scene": i, "source": clip[0][:120], "id": clip[2], "credit": out["image"]["credit"], "rate": rate})
+            elif not sc.get("image"):
+                print(f"scene {i}: no clip found and no fallback image", file=sys.stderr)
+                sys.exit(2)
+            else:
+                print(f"scene {i}: no clip, using fallback image", file=sys.stderr)
+        if sc.get("image") and not clip:
             img = sc["image"]
             f = f"job/img{i}.jpg"
             fetch(img["url"], os.path.join(PUB, f))
@@ -92,7 +164,7 @@ def main(job_path):
                 out[key] = {**sc[key], "at": cue_time(sc[key], vo_text, vo_dur)}
         if sc.get("chips"):
             out["chips"] = [{**c, "at": cue_time(c, vo_text, vo_dur)} for c in sc["chips"]]
-        out["seconds"] = round(max(float(sc.get("minSeconds", 2.2)), vo_dur + 0.55), 2)
+        out["seconds"] = seconds
         scenes.append(out)
 
     end = dict(job.get("end", {"l1": "Questions?", "l2": "Walk in or call."}))
@@ -112,6 +184,7 @@ def main(job_path):
     props = {**DEFAULTS, **{k: v for k, v in job.items() if k in ("theme", "series", "steps", "source", "footer", "phone", "disclaimer", "checklist")},
              "music": "job/music.wav", "scenes": scenes, "end": end}
     json.dump(props, open(os.path.join(ROOT, "template", "props.json"), "w"), indent=1)
+    json.dump(clips_log, open(os.path.join(ROOT, "template", "clips.json"), "w"), indent=1)
     print(json.dumps({"id": job["id"], "seconds": round(total - 1, 1), "scenes": len(scenes)}))
 
 

@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import {
-  AbsoluteFill, Audio, Img, Sequence, continueRender, delayRender,
+  AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, continueRender, delayRender,
   interpolate, spring, staticFile, useCurrentFrame, useVideoConfig,
 } from "remotion";
 import "@fontsource/anton/400.css";
@@ -19,7 +19,7 @@ export type Scene = {
   step?: number; l1: string; l2?: string;
   vo?: { text: string; file: string; dur: number };
   seconds: number;
-  image?: { file: string; credit?: string; focus?: string };
+  image?: { file: string; credit?: string; focus?: string; video?: boolean; rate?: number; start?: number };
   graphic?: "checklist" | "quote";
   chips?: Timed[]; stamp?: Timed; big?: Timed & { sub?: string }; bubble?: Timed;
   quote?: { text: string; by?: string };
@@ -165,14 +165,23 @@ const Bubble: React.FC<{ b: Timed; t: Theme }> = ({ b, t }) => {
   );
 };
 
+const Media: React.FC<{ img: NonNullable<Scene["image"]>; style?: React.CSSProperties }> = ({ img, style }) => {
+  const st: React.CSSProperties = { width: "100%", height: "100%", objectFit: "cover", objectPosition: img.focus ?? "50% 40%", ...style };
+  if (img.video) {
+    return <OffthreadVideo src={staticFile(img.file)} muted playbackRate={img.rate ?? 1} startFrom={Math.round((img.start ?? 0) * FPS)} style={st} />;
+  }
+  return <Img src={staticFile(img.file)} style={st} />;
+};
+
 const Photo: React.FC<{ s: Scene; dur: number; dir: number }> = ({ s, dur, dir }) => {
   const f = useCurrentFrame();
-  const z = interpolate(f, [0, dur], [1.06, 1.18], { extrapolateRight: "clamp" });
-  const x = interpolate(f, [0, dur], [0, dir * 24], { extrapolateRight: "clamp" });
+  const moving = !!s.image?.video;
+  const z = interpolate(f, [0, dur], moving ? [1.02, 1.07] : [1.06, 1.18], { extrapolateRight: "clamp" });
+  const x = interpolate(f, [0, dur], [0, moving ? 0 : dir * 24], { extrapolateRight: "clamp" });
   if (!s.image) return null;
   return (
     <AbsoluteFill style={{ transform: `scale(${z}) translateX(${x}px)` }}>
-      <Img src={staticFile(s.image.file)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: s.image.focus ?? "50% 40%" }} />
+      <Media img={s.image} />
     </AbsoluteFill>
   );
 };
@@ -182,7 +191,7 @@ const Checklist: React.FC<{ p: Props; t: Theme; s: Scene }> = ({ p, t, s }) => {
   const items = p.checklist?.items ?? [];
   return (
     <AbsoluteFill>
-      {s.image && <Img src={staticFile(s.image.file)} style={{ width: "100%", height: "100%", objectFit: "cover", filter: "blur(4px) brightness(0.75)" }} />}
+      {s.image && <Media img={s.image} style={{ filter: "blur(4px) brightness(0.75)" }} />}
       <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}>
         <div style={{ width: 830, background: "#fff", borderRadius: 30, padding: "38px 44px", transform: `translateY(${(1 - pc) * 140}px) rotate(-2deg)`, opacity: pc, boxShadow: "0 30px 60px rgba(0,0,0,0.45)" }}>
           <div style={{ fontFamily: MONT, fontWeight: 900, fontSize: 40, color: "#141a22", borderBottom: `5px solid ${t.accent}`, paddingBottom: 14, marginBottom: 16 }}>{p.checklist?.title}</div>
@@ -207,7 +216,7 @@ const QuoteCard: React.FC<{ s: Scene; t: Theme }> = ({ s, t }) => {
   const p = usePop(3, false, 13);
   return (
     <AbsoluteFill>
-      {s.image && <Img src={staticFile(s.image.file)} style={{ width: "100%", height: "100%", objectFit: "cover", filter: "blur(4px) brightness(0.6)" }} />}
+      {s.image && <Media img={s.image} style={{ filter: "blur(4px) brightness(0.6)" }} />}
       <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", padding: 60 }}>
         <div style={{ background: "rgba(10,18,28,0.82)", border: `3px solid ${t.accent}`, borderRadius: 28, padding: "44px 48px", opacity: p, transform: `translateY(${(1 - p) * 60}px)` }}>
           <div style={{ fontFamily: MONT, fontWeight: 800, fontSize: 46, lineHeight: 1.25, color: "#fff" }}>“{s.quote?.text}”</div>

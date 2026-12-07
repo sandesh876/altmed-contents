@@ -29,4 +29,7 @@ json.dump({"mean_volume_db": mean, "duration_s": round(dur, 2), "ok": ok}, open(
 print("checks", mean, dur, ok)
 sys.exit(0 if ok else 1)
 PY
+# Contact sheet for review (one frame every 1.5 s) and the clip log
+ffmpeg -v error -y -i "$OUT/reel.mp4" -vf "fps=1/1.5,scale=216:-1,tile=8x3" -frames:v 1 "$OUT/sheet.jpg" || true
+cp "$ROOT/template/clips.json" "$OUT/clips.json" 2>/dev/null || true
 cp "$JOB" "$OUT/job.json"

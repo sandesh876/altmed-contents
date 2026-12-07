@@ -3,3 +3,4 @@ template/public/job/
 template/props.json
 .kokoro/
 __pycache__/
+template/clips.json
