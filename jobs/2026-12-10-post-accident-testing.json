@@ -31,7 +31,7 @@
    "l2": "Test if cited.",
    "vo": "If someone is treated away from the scene, or a vehicle is towed, test when the driver gets a citation.",
    "video": {
-    "query": "tow truck accident"
+    "query": "tow truck"
    },
    "image": {
     "url": "https://images.unsplash.com/photo-1698705223931-5a8e3a8b29bc?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
@@ -58,7 +58,7 @@
    "l2": "8-hour cut-off.",
    "vo": "Alcohol tests should happen within two hours. After eight hours, stop trying and document why.",
    "video": {
-    "query": "police car lights night"
+    "query": "breathalyzer"
    },
    "image": {
     "url": "https://images.unsplash.com/photo-1504846257989-a76209d9d2ac?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
@@ -75,7 +75,7 @@
    "l2": "32-hour cut-off.",
    "vo": "Drug tests must be done within 32 hours of the crash.",
    "video": {
-    "query": "laboratory urine sample test"
+    "query": "urine sample laboratory"
    },
    "image": {
     "url": "https://images.unsplash.com/photo-1639772823849-6efbd173043c?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
@@ -92,7 +92,7 @@
    "l2": "stay available.",
    "vo": "The driver has to stay available for testing, or it can count as a refusal.",
    "video": {
-    "query": "truck driver"
+    "query": "truck driver cab"
    },
    "image": {
     "url": "https://images.unsplash.com/photo-1574757974346-45bae947d89a?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
@@ -124,5 +124,5 @@
    "https://csp.colorado.gov/sites/csp/files/documents/Post%20Crash%20Testing%20Requirements.pdf"
   ]
  },
- "rev": 3
+ "rev": 4
 }
