@@ -2,3 +2,4 @@ date,pillar,theme,topic,hook,format,seconds,voice,id
 2026-12-09,Weight and metabolic health,plum,A1C ranges and who should test,"5.7% on your A1C? That's prediabetes.",number reveal + ranges + bubble,28.4,af_heart,2026-12-09-a1c-numbers
 2026-12-10,Employer compliance,charcoal,DOT post-accident testing triggers and time limits,"Fatal crash? Test. Every time.",rules + number reveals + stamps,37.5,af_heart,2026-12-10-post-accident-testing
 2026-12-08,Everyday health / before your visit,teal,Strep throat vs viral sore throat and rapid strep test,"Sore throat + cough? Probably not strep.",myth-vs-fact stamp + chips + bubble + number reveal,35.1,af_heart,2026-12-08-strep-or-virus
+2026-12-09,Weight and metabolic health,plum,Waist size risk thresholds and how to measure,"Waist over 35 inches? Your risk goes up.",number reveal + chips + stamp + bubble,30.2,af_heart,2026-12-09-waist-size

@@ -1,8 +1,21 @@
 {
- "status": "scheduled",
+ "status": "sent",
  "secure_url": "https://raw.githubusercontent.com/sandesh876/altmed-contents/main/videos/2026-12-09-a1c-numbers/reel.mp4",
- "scheduled": {"facebook": "6b16d4c54eb18e4ff963474e", "instagram": "6b16d4cdc6a419312f107a06", "tiktok": "6b16d4cec6a419312f107bd1"},
+ "scheduled": {
+  "facebook": "6b16d4c54eb18e4ff963474e",
+  "instagram": "6b16d4cdc6a419312f107a06",
+  "tiktok": "6b16d4cec6a419312f107bd1"
+ },
  "drafts": {},
- "stale_drafts_to_delete_by_hand": ["6b16c66fd4e0b52ed98f48e6", "6b16c66ed4e0b52ed98f489b", "6b16c6641aabade460d273a7"],
- "due": {"facebook": "2026-12-09T10:00:00-05:00", "instagram": "2026-12-09T18:30:00-05:00", "tiktok": "2026-12-09T18:30:00-05:00"}
+ "stale_drafts_to_delete_by_hand": [
+  "6b16c66fd4e0b52ed98f48e6",
+  "6b16c66ed4e0b52ed98f489b",
+  "6b16c6641aabade460d273a7"
+ ],
+ "due": {
+  "facebook": "2026-12-09T10:00:00-05:00",
+  "instagram": "2026-12-09T18:30:00-05:00",
+  "tiktok": "2026-12-09T18:30:00-05:00"
+ },
+ "note": "Published on Dec 7, 2026 (~10:07 AM ET) after Mina cleared the queue; listed IDs no longer exist. Dec 9 slot now uses 2026-12-09-waist-size."
 }
