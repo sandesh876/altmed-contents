@@ -108,7 +108,8 @@ def pixabay_pick(query, min_seconds, used):
             continue
         tags = h.get("tags", "").lower()
         match = sum(1 for w in words if w in tags or w.rstrip("s") in tags)
-        if words and match == 0:
+        need = len(words) if len(words) <= 2 else len(words) - 1
+        if words and match < need:
             continue
         vids = h.get("videos", {})
         f = next((vids.get(k) for k in ("medium", "small") if (vids.get(k) or {}).get("url")), None)

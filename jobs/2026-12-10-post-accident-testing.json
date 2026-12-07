@@ -92,7 +92,7 @@
    "l2": "stay available.",
    "vo": "The driver has to stay available for testing, or it can count as a refusal.",
    "video": {
-    "query": "truck driver cab"
+    "query": "truck driver"
    },
    "image": {
     "url": "https://images.unsplash.com/photo-1574757974346-45bae947d89a?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
@@ -124,5 +124,5 @@
    "https://csp.colorado.gov/sites/csp/files/documents/Post%20Crash%20Testing%20Requirements.pdf"
   ]
  },
- "rev": 4
+ "rev": 5
 }
