@@ -22,6 +22,9 @@
     "text": "5.7%",
     "sub": "prediabetes starts here",
     "cue": "prediabetes"
+   },
+   "video": {
+    "query": "blood sugar test"
    }
   },
   {
@@ -38,7 +41,10 @@
      "cue": "normal",
      "tone": "green"
     }
-   ]
+   ],
+   "video": {
+    "query": "healthy breakfast"
+   }
   },
   {
    "l1": "5.7% to 6.4%",
@@ -54,7 +60,10 @@
      "cue": "prediabetes",
      "tone": "accent"
     }
-   ]
+   ],
+   "video": {
+    "query": "blood sample laboratory"
+   }
   },
   {
    "l1": "6.5% or higher",
@@ -69,6 +78,9 @@
     "text": "Diabetes range",
     "cue": "diabetes",
     "tone": "red"
+   },
+   "video": {
+    "query": "laboratory test tube"
    }
   },
   {
@@ -83,6 +95,9 @@
    "bubble": {
     "text": "Can I get an A1C test today?",
     "cue": "younger"
+   },
+   "video": {
+    "query": "doctor patient"
    }
   }
  ],
@@ -103,5 +118,5 @@
    "https://www.cdc.gov/diabetes/diabetes-testing/prediabetes-a1c-test.html"
   ]
  },
- "rev": 3
+ "rev": 4
 }
