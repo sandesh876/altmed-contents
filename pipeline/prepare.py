@@ -93,12 +93,14 @@ def pixabay_pick(query, min_seconds, used):
     if not key:
         return None
     from urllib.parse import quote
+    print(f"pixabay: searching '{query}'", file=sys.stderr)
     url = f"https://pixabay.com/api/videos/?key={key}&q={quote(query[:100])}&per_page=30&safesearch=true&video_type=film"
     try:
         data = json.load(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "altmed-contents-render/1.0"}), timeout=30))
     except Exception as e:
         print("pixabay search failed:", e, file=sys.stderr)
         return None
+    print(f"pixabay: {len(data.get('hits', []))} hits for '{query}'", file=sys.stderr)
     best = None
     for h in data.get("hits", []):
         if h["id"] in used or h.get("duration", 0) < min(min_seconds * 0.6, 6):
@@ -152,6 +154,8 @@ def main(job_path):
 
     scenes = []
     used_clips, clips_log = set(), []
+    print("clip keys:", "PIXABAY set" if os.environ.get("PIXABAY_API_KEY") else "PIXABAY missing",
+          "/", "PEXELS set" if os.environ.get("PEXELS_API_KEY") else "PEXELS missing", file=sys.stderr)
     for i, sc in enumerate(job["scenes"]):
         out = {k: v for k, v in sc.items() if k not in ("vo", "image", "video", "chips", "stamp", "big", "bubble", "minSeconds")}
         vo_text = sc.get("vo", "")
