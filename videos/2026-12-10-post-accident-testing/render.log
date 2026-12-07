@@ -1,0 +1,18 @@
+clip keys: PIXABAY set / PEXELS missing
+pixabay: searching 'truck highway night'
+pixabay: 50 hits for 'truck highway night'
+pixabay: picked 388379 tags='highway, traffic, road, transport, truck, cars, night, transportation, travel, lights, vehicles, motorway'
+pixabay: searching 'tow truck'
+pixabay: 50 hits for 'tow truck'
+pixabay: picked 247587 tags='aerial view, asphalt, auto transport, autostrada, bridge, car, drive, drone view, european, highway, intersection, junction, lane, motorway, road, speed, technology, town, traffic, traffic circle, traffic junction, transportation, truck, vehicle, vertical'
+pixabay: searching 'breathalyzer'
+pixabay: 0 hits for 'breathalyzer'
+scene 2: no clip, using fallback image
+pixabay: searching 'urine sample laboratory'
+pixabay: 50 hits for 'urine sample laboratory'
+pixabay: picked 197483 tags='sample, laboratory, quality, science, medicine, chemistry, liquid, yellow'
+pixabay: searching 'truck driver cab'
+pixabay: 50 hits for 'truck driver cab'
+pixabay: picked 2029 tags='cabriolet, car, bmw, convertible, drop-head coupe, open-top convertible, vehicle, automobile, transportation, driver, luxury cars, auto, transport, motor, automotive, car engine, metallic, transmission, compression, alloy'
+{"id": "2026-12-10-post-accident-testing", "seconds": 37.4, "scenes": 5}
+checks -18.7 37.5 True
