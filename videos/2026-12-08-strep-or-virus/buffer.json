@@ -1,7 +1,16 @@
 {
- "status": "scheduled",
+ "status": "sent",
  "secure_url": "https://raw.githubusercontent.com/sandesh876/altmed-contents/main/videos/2026-12-08-strep-or-virus/reel.mp4",
- "scheduled": {"facebook": "6b16e08dd9995ed1b1565493", "instagram": "6b16e08dcde26374dda981a0", "tiktok": "6b16e08ed9995ed1b156551a"},
+ "scheduled": {
+  "facebook": "6b16e08dd9995ed1b1565493",
+  "instagram": "6b16e08dcde26374dda981a0",
+  "tiktok": "6b16e08ed9995ed1b156551a"
+ },
  "drafts": {},
- "due": {"facebook": "2026-12-08T10:00:00-05:00", "instagram": "2026-12-08T18:30:00-05:00", "tiktok": "2026-12-08T18:30:00-05:00"}
+ "due": {
+  "facebook": "2026-12-08T10:00:00-05:00",
+  "instagram": "2026-12-08T18:30:00-05:00",
+  "tiktok": "2026-12-08T18:30:00-05:00"
+ },
+ "reel_removed": "2026-12-09: all three strep posts show as sent in Buffer (FB 15:04Z, TikTok 23:31Z, IG 23:31Z on Dec 8)"
 }
