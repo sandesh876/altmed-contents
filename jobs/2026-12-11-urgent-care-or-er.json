@@ -10,33 +10,53 @@
  "speed": 1.05,
  "checklist": {
   "title": "Urgent care is for:",
-  "items": ["Colds and flu", "Sore throats and earaches", "Low-grade fevers", "Sprains and back pain", "Minor cuts and burns"]
+  "items": [
+   "Colds and flu",
+   "Sore throats and earaches",
+   "Low-grade fevers",
+   "Sprains and back pain",
+   "Minor cuts and burns"
+  ]
  },
  "scenes": [
   {
    "l1": "Chest pain?",
    "l2": "Call 911. Not urgent care.",
    "vo": "Severe chest pain or pressure? Call 911, not urgent care.",
-   "video": { "query": "ambulance lights night" },
    "image": {
     "url": "https://images.unsplash.com/photo-1642438114426-bad6b9ce05da?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
     "credit": "Photo: Mat Napo / Unsplash"
    },
-   "stamp": { "text": "Call 911", "cue": "911", "tone": "red" }
+   "stamp": {
+    "text": "Call 911",
+    "cue": "911",
+    "tone": "red"
+   }
   },
   {
    "l1": "Heavy bleeding?",
    "l2": "Go to the ER.",
    "vo": "Heavy bleeding, a deep wound, or a bone through the skin? Go to the emergency room.",
-   "video": { "query": "hospital emergency entrance" },
    "image": {
     "url": "https://images.unsplash.com/photo-1758404958502-44f156617bae?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
     "credit": "Photo: Aconitum / Unsplash"
    },
    "chips": [
-    { "text": "Heavy bleeding", "cue": "bleeding", "tone": "red" },
-    { "text": "Deep wound", "cue": "deep", "tone": "red" },
-    { "text": "Bone through skin", "cue": "bone", "tone": "red" }
+    {
+     "text": "Heavy bleeding",
+     "cue": "bleeding",
+     "tone": "red"
+    },
+    {
+     "text": "Deep wound",
+     "cue": "deep",
+     "tone": "red"
+    },
+    {
+     "text": "Bone through skin",
+     "cue": "bone",
+     "tone": "red"
+    }
    ]
   },
   {
@@ -53,12 +73,17 @@
    "l1": "Not sure?",
    "l2": "Call before you go.",
    "vo": "Not sure which one? Call your doctor or a nurse advice line first.",
-   "video": { "query": "woman talking on phone at home" },
+   "video": {
+    "query": "woman talking on phone at home"
+   },
    "image": {
     "url": "https://images.unsplash.com/photo-1594735974070-b678995b9f09?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
     "credit": "Photo: Anthony Tran / Unsplash"
    },
-   "bubble": { "text": "ER or urgent care?", "cue": "sure" }
+   "bubble": {
+    "text": "ER or urgent care?",
+    "cue": "sure"
+   }
   }
  ],
  "end": {
@@ -79,5 +104,5 @@
    "https://altmedfirst.com/services"
   ]
  },
- "rev": 1
+ "rev": 2
 }
