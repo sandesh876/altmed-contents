@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-11-urgent-care-or-er",
+ "date": "2026-12-11",
+ "pillar": "Trust and people",
+ "theme": "teal",
+ "series": "Clinic FAQ",
+ "steps": 0,
+ "source": "Source: MedlinePlus (NIH) · General info, not medical advice",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "checklist": {
+  "title": "Urgent care is for:",
+  "items": ["Colds and flu", "Sore throats and earaches", "Low-grade fevers", "Sprains and back pain", "Minor cuts and burns"]
+ },
+ "scenes": [
+  {
+   "l1": "Chest pain?",
+   "l2": "Call 911. Not urgent care.",
+   "vo": "Severe chest pain or pressure? Call 911, not urgent care.",
+   "video": { "query": "ambulance lights night" },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1642438114426-bad6b9ce05da?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
+    "credit": "Photo: Mat Napo / Unsplash"
+   },
+   "stamp": { "text": "Call 911", "cue": "911", "tone": "red" }
+  },
+  {
+   "l1": "Heavy bleeding?",
+   "l2": "Go to the ER.",
+   "vo": "Heavy bleeding, a deep wound, or a bone through the skin? Go to the emergency room.",
+   "video": { "query": "hospital emergency entrance" },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1758404958502-44f156617bae?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
+    "credit": "Photo: Aconitum / Unsplash"
+   },
+   "chips": [
+    { "text": "Heavy bleeding", "cue": "bleeding", "tone": "red" },
+    { "text": "Deep wound", "cue": "deep", "tone": "red" },
+    { "text": "Bone through skin", "cue": "bone", "tone": "red" }
+   ]
+  },
+  {
+   "l1": "Flu or a sprain?",
+   "l2": "That's urgent care.",
+   "vo": "Colds, flu, sore throats, earaches, sprains and minor cuts? That's what urgent care is for.",
+   "graphic": "checklist",
+   "image": {
+    "url": "https://images.unsplash.com/photo-1621850204256-a84f9acbc5e9?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
+    "credit": "Photo: Farzad Mohamadi / Unsplash"
+   }
+  },
+  {
+   "l1": "Not sure?",
+   "l2": "Call before you go.",
+   "vo": "Not sure which one? Call your doctor or a nurse advice line first.",
+   "video": { "query": "woman talking on phone at home" },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1594735974070-b678995b9f09?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
+    "credit": "Photo: Anthony Tran / Unsplash"
+   },
+   "bubble": { "text": "ER or urgent care?", "cue": "sure" }
+  }
+ ],
+ "end": {
+  "l1": "Flu, cut or sprain?",
+  "l2": "Walk in weekdays.",
+  "cta": "Walk-ins Mon–Fri 9–5",
+  "vo": "Altmed Medical Center in Manassas. Walk-ins welcome on weekdays."
+ },
+ "post": {
+  "facebook": "Severe chest pain or pressure? Call 911. That's not an urgent care visit.\n\nA quick guide from MedlinePlus (NIH):\n• Call 911: severe chest pain, severe shortness of breath, sudden weakness on one side\n• Go to the ER: heavy bleeding, a deep wound, a bone pushing through the skin\n• Urgent care: colds, flu, sore throats, earaches, low-grade fevers, sprains, minor cuts and burns\n• Not sure? Call your doctor or a nurse advice line first\n\nIn Manassas, VA or anywhere in Prince William County, Altmed Medical Center takes walk-ins Monday to Friday, 9 AM to 5 PM. Call (703) 361-4357 or book at altmedfirst.com.\n\nShare this so your family knows where to go.\n\n#UrgentCare #EmergencyRoom #ManassasVA #PrinceWilliamCounty #AltmedMedicalCenter",
+  "instagram": "Chest pain? Call 911, not urgent care. Flu, sore throat or a sprain? That's urgent care. 🩺\n\nSave this for the next time you're not sure where to go (guide: MedlinePlus, NIH).\n\nWalk-in urgent care in Manassas, VA for Prince William County at Altmed Medical Center, Mon–Fri 9–5.\n\n#UrgentCare #EmergencyRoom #ManassasVA #PrinceWilliamCounty #AltmedMedicalCenter",
+  "tiktok": "Urgent care or ER? Chest pain means 911. Flu or a sprain means urgent care. #UrgentCare #EmergencyRoom #ManassasVA #PrinceWilliamCounty #AltmedMedicalCenter",
+  "tiktok_title": "Urgent care or ER? Manassas VA guide",
+  "first_comment": "Quick poll: sprained ankle on a Saturday. ER or urgent care? 👇 Walk-ins weekdays at Altmed Medical Center, 8551 Rixlew Lane, Manassas · (703) 361-4357",
+  "google_business": "Urgent care or the ER? MedlinePlus (NIH) advises calling 911 for severe chest pain or pressure, severe shortness of breath or sudden weakness on one side, and going to the emergency room for heavy bleeding, a deep wound or a bone pushing through the skin. Urgent care is for problems that aren't life-threatening, like colds, flu, sore throats, earaches, low-grade fevers, sprains and minor cuts or burns. Not sure? Call your doctor or a nurse advice line. Altmed Medical Center in Manassas welcomes walk-ins Monday to Friday, 9 AM to 5 PM. Call (703) 361-4357.",
+  "sources": [
+   "https://medlineplus.gov/ency/patientinstructions/000593.htm",
+   "https://altmedfirst.com/services"
+  ]
+ },
+ "rev": 1
+}
