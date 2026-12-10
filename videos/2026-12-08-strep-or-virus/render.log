@@ -1,4 +1,4 @@
-[0;93m2026-12-07 16:34:20.448044812 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-10 11:25:50.275454142 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 clip keys: PIXABAY set / PEXELS missing
 pixabay: searching 'woman sore throat touching neck'
 pixabay: 50 hits for 'woman sore throat touching neck'
@@ -8,7 +8,7 @@ pixabay: 50 hits for 'sick woman blanket couch tea'
 scene 2: no clip, using fallback image
 pixabay: searching 'doctor examining patient throat'
 pixabay: 50 hits for 'doctor examining patient throat'
-scene 3: no clip, using fallback image
+pixabay: picked 144005 tags='child, boy, pediatric care, pediatrician, doctor, throat examination, oral examination, examination, mouth, tongue depressor, healthcare, patient, clinic, health, diagnosis, checkup, medical instrument, medical examination, care, close-up, indoor'
 pixabay: searching 'woman resting on sofa with mug'
 pixabay: 50 hits for 'woman resting on sofa with mug'
 scene 4: no clip, using fallback image
