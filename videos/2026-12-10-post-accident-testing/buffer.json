@@ -1,8 +1,21 @@
 {
- "status": "scheduled",
+ "status": "sent",
  "secure_url": "https://raw.githubusercontent.com/sandesh876/altmed-contents/main/videos/2026-12-10-post-accident-testing/reel.mp4",
- "scheduled": {"facebook": "6b16e1a6d2b93f464ce8d62f", "instagram": "6b16e1a7d2b93f464ce8d6c7", "tiktok": "6b16e1a76e5e5c3966103816"},
+ "scheduled": {
+  "facebook": "6b16e1a6d2b93f464ce8d62f",
+  "instagram": "6b16e1a7d2b93f464ce8d6c7",
+  "tiktok": "6b16e1a76e5e5c3966103816"
+ },
  "drafts": {},
- "replaced_ids_deleted_by_mina_dec7": {"facebook": "6b16cf9547b9bc0d1dd213f1", "instagram": "6b16cf9435ee36147d19ca6c", "tiktok": "6b16cf9547b9bc0d1dd21399"},
- "due": {"facebook": "2026-12-10T10:00:00-05:00", "instagram": "2026-12-10T18:30:00-05:00", "tiktok": "2026-12-10T18:30:00-05:00"}
+ "replaced_ids_deleted_by_mina_dec7": {
+  "facebook": "6b16cf9547b9bc0d1dd213f1",
+  "instagram": "6b16cf9435ee36147d19ca6c",
+  "tiktok": "6b16cf9547b9bc0d1dd21399"
+ },
+ "due": {
+  "facebook": "2026-12-10T10:00:00-05:00",
+  "instagram": "2026-12-10T18:30:00-05:00",
+  "tiktok": "2026-12-10T18:30:00-05:00"
+ },
+ "reel_removed": "2026-12-11: all posts show as sent in Buffer"
 }
