@@ -47,7 +47,10 @@ def cue_time(item, vo_text, vo_dur):
 
 def fetch(url, dest):
     if not url.startswith("http"):
-        shutil.copy(url.replace("file://", ""), dest)
+        path = url.replace("file://", "")
+        if not os.path.isabs(path):  # repo-relative, e.g. media/library/clip.mp4
+            path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), path)
+        shutil.copy(path, dest)
         return
     req = urllib.request.Request(url, headers={"User-Agent": "altmed-contents-render/1.0"})
     with urllib.request.urlopen(req, timeout=60) as r, open(dest, "wb") as f:
