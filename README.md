@@ -44,5 +44,5 @@ Render locally: `KOKORO_DIR=<model dir> bash pipeline/render.sh jobs/<id>.json` 
 
 `cue` = the word in the scene's voiceover where the overlay appears (or give `"at"` in seconds). The first scene shows its headline fully at frame 0, so the payoff is on screen before anyone scrolls.
 
-Clips: Pixabay or Pexels (free stock video; credit shown on screen). The render picks the first portrait HD clip for the scene's query, never reusing a clip within a video, and slows it (down to 0.5×) if it is shorter than the scene. `videos/<id>/sheet.jpg` (a frame every 1.5 s) and `clips.json` show what was picked.
-Photos: Unsplash (free for commercial use; credit shown on the photo). Music: generated per video by `pipeline/music.py` (original, no licence needed). Voice: AI (label posts as AI-generated where the platform asks).
+Clips: Pixabay or Pexels (free stock video). Credits are recorded in the job and `clips.json` but not shown on screen (none of Unsplash, Pixabay or Pexels requires attribution; set `"showCredits": true` in a job to show them). The render picks the first portrait HD clip for the scene's query, never reusing a clip within a video, and slows it (down to 0.5×) if it is shorter than the scene. `videos/<id>/sheet.jpg` (a frame every 1.5 s) and `clips.json` show what was picked.
+Photos: Unsplash (free for commercial use; attribution not required) or Altmed's own `media/library`. Music: generated per video by `pipeline/music.py` (original, no licence needed). Voice: AI (label posts as AI-generated where the platform asks).

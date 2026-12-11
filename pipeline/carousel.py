@@ -43,7 +43,7 @@ def slide_html(s, idx, total, theme, series, source, tmp):
     p = s.get("photo")
     url = photo_url(p, tmp, idx)
     focus = (p or {}).get("focus", "50% 50%")
-    credit = esc((p or {}).get("credit", ""))
+    credit = ""  # credits stay in the post JSON; Unsplash/Pixabay/Pexels don't require on-image attribution
     kind = s.get("kind", "point")
     counter = f'<div class="count">{idx}/{total}</div>' if total > 1 else ""
     if kind == "image":

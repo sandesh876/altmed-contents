@@ -212,9 +212,10 @@ def main(job_path):
                 fetch(clip[0], os.path.join(PUB, f))
                 d = probe_duration(os.path.join(PUB, f)) - float(v.get("start", 0))
                 rate = max(0.5, min(1.0, d / seconds)) if d > 0 else 1.0
-                out["image"] = {"file": f, "credit": v.get("credit") or clip[1], "focus": v.get("focus", "50% 50%"),
+                credit = v.get("credit") or clip[1]
+                out["image"] = {"file": f, "credit": credit if job.get("showCredits") else "", "focus": v.get("focus", "50% 50%"),
                                 "video": True, "rate": round(rate, 3), "start": float(v.get("start", 0))}
-                clips_log.append({"scene": i, "source": clip[0][:120], "id": clip[2], "credit": out["image"]["credit"], "rate": rate})
+                clips_log.append({"scene": i, "source": clip[0][:120], "id": clip[2], "credit": credit, "rate": rate})
             elif not sc.get("image"):
                 print(f"scene {i}: no clip found and no fallback image", file=sys.stderr)
                 sys.exit(2)
@@ -224,7 +225,7 @@ def main(job_path):
             img = sc["image"]
             f = f"job/img{i}.jpg"
             fetch(img["url"], os.path.join(PUB, f))
-            out["image"] = {"file": f, "credit": img.get("credit", ""), "focus": img.get("focus", "50% 40%")}
+            out["image"] = {"file": f, "credit": img.get("credit", "") if job.get("showCredits") else "", "focus": img.get("focus", "50% 40%")}
         for key in ("stamp", "big", "bubble"):
             if sc.get(key):
                 out[key] = {**sc[key], "at": cue_time(sc[key], vo_text, vo_dur)}
