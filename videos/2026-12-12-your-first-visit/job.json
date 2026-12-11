@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-12-your-first-visit",
+ "date": "2026-12-12",
+ "pillar": "Trust and people",
+ "theme": "teal",
+ "series": "Your first visit",
+ "steps": 4,
+ "source": "Altmed Medical Center · General info, not medical advice",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "scenes": [
+  {
+   "step": 1,
+   "l1": "First time here?",
+   "l2": "Just walk in.",
+   "vo": "First time at Altmed Medical Center in Manassas? Just walk in, Monday to Friday.",
+   "image": {
+    "url": "media/library/20261211-building-front-sign.jpg",
+    "credit": "Altmed Medical Center",
+    "focus": "50% 62%"
+   },
+   "chips": [
+    {
+     "text": "Mon–Fri",
+     "cue": "monday",
+     "tone": "accent"
+    },
+    {
+     "text": "9 AM – 5 PM",
+     "cue": "friday"
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "l1": "Check in",
+   "l2": "at the front desk.",
+   "vo": "Check in at the front desk. Booked ahead online? Appointments get priority.",
+   "video": {
+    "url": "media/library/20261211-front-counter-office-mural.mp4",
+    "credit": "Altmed Medical Center",
+    "start": 0.5
+   },
+   "image": {
+    "url": "media/library/20261211-front-counter-weightloss-poster.jpg",
+    "credit": "Altmed Medical Center"
+   },
+   "chips": [
+    {
+     "text": "Appointments get priority",
+     "cue": "priority",
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "step": 3,
+   "l1": "Have a seat.",
+   "l2": "We'll call your name.",
+   "vo": "Grab a seat in the waiting room until we call your name.",
+   "video": {
+    "url": "media/library/20261211-waiting-chairs-front-desk.mp4",
+    "credit": "Altmed Medical Center",
+    "start": 0
+   },
+   "image": {
+    "url": "media/library/20261211-waiting-room-plants.jpg",
+    "credit": "Altmed Medical Center"
+   }
+  },
+  {
+   "step": 4,
+   "l1": "Private exam room.",
+   "l2": "Bring your questions.",
+   "vo": "Then it's you and your provider in a private exam room. Bring your questions.",
+   "video": {
+    "url": "media/library/20261211-exam-room-chairs-table.mp4",
+    "credit": "Altmed Medical Center",
+    "start": 0
+   },
+   "image": {
+    "url": "media/library/20261211-exam-table-room.jpg",
+    "credit": "Altmed Medical Center"
+   },
+   "bubble": {
+    "text": "What should I ask?",
+    "cue": "questions"
+   }
+  }
+ ],
+ "end": {
+  "l1": "See you soon.",
+  "l2": "Walk in Mon–Fri, 9–5.",
+  "cta": "8551 Rixlew Lane, Manassas",
+  "vo": "Altmed Medical Center in Manassas. Walk-ins welcome on weekdays."
+ },
+ "post": {
+  "facebook": "Never been to Altmed Medical Center? Here's what your first walk-in visit looks like, filmed in our clinic.\n\n1. Walk in: Monday to Friday, 9 AM to 5 PM\n2. Check in at the front desk (booked ahead online? appointments get priority)\n3. Have a seat in the waiting room until we call your name\n4. See your provider in a private exam room, and bring your questions\n\nWe're at 8551 Rixlew Lane in Manassas, VA, serving Prince William County with urgent care, primary care, DOT physicals and occupational health. Call (703) 361-4357 or book at altmedfirst.com.\n\nShare this with a neighbor who's looking for a local clinic.\n\n#WalkInClinic #UrgentCare #ManassasVA #PrinceWilliamCounty #AltmedMedicalCenter",
+  "instagram": "First time at Altmed Medical Center? Here's your walk-in visit in 4 steps, filmed in our Manassas clinic. 🏥\n\nWalk in Mon–Fri 9–5 · check in at the front desk · short wait · private exam room. Booked ahead? Appointments get priority.\n\nSave this for your first visit. 8551 Rixlew Lane, Manassas, VA, serving Prince William County.\n\n#WalkInClinic #UrgentCare #ManassasVA #PrinceWilliamCounty #AltmedMedicalCenter",
+  "tiktok": "Your first walk-in visit at our Manassas clinic, in 4 steps. #WalkInClinic #UrgentCare #ManassasVA #PrinceWilliamCounty #AltmedMedicalCenter",
+  "tiktok_title": "Walk-in clinic tour in Manassas VA",
+  "first_comment": "Have you been in yet? Tell us what you'd like to see next: the DOT physical room or a day at the front desk 👇 Altmed Medical Center, 8551 Rixlew Lane, Manassas · (703) 361-4357",
+  "google_business": "New to Altmed Medical Center? Your first walk-in visit is simple: walk in Monday to Friday, 9 AM to 5 PM, check in at the front desk, have a seat in our waiting room, then see your provider in a private exam room. Patients who book ahead online are given priority. We offer urgent care, primary care, DOT physicals and occupational health for Manassas and Prince William County at 8551 Rixlew Lane. Call (703) 361-4357 or book at altmedfirst.com.",
+  "sources": [
+   "https://altmedfirst.com/services",
+   "Clinic door sign (media/library/20261211-door-sign-walkins.jpg): walk-in patients always welcome; patients with appointments are given priority"
+  ]
+ },
+ "rev": 2
+}
