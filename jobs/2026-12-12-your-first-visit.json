@@ -20,8 +20,15 @@
     "focus": "50% 62%"
    },
    "chips": [
-    { "text": "Mon–Fri", "cue": "monday", "tone": "accent" },
-    { "text": "9 AM – 5 PM", "cue": "friday" }
+    {
+     "text": "Mon–Fri",
+     "cue": "monday",
+     "tone": "accent"
+    },
+    {
+     "text": "9 AM – 5 PM",
+     "cue": "friday"
+    }
    ]
   },
   {
@@ -29,26 +36,56 @@
    "l1": "Check in",
    "l2": "at the front desk.",
    "vo": "Check in at the front desk. Booked ahead online? Appointments get priority.",
-   "video": { "url": "media/library/20261211-waiting-to-front-desk.mp4", "credit": "Altmed Medical Center", "start": 16.5 },
-   "image": { "url": "media/library/20261211-front-counter-weightloss-poster.jpg", "credit": "Altmed Medical Center" },
-   "chips": [ { "text": "Appointments get priority", "cue": "priority", "tone": "accent" } ]
+   "video": {
+    "url": "media/library/20261211-front-counter-office-mural.mp4",
+    "credit": "Altmed Medical Center",
+    "start": 0.5
+   },
+   "image": {
+    "url": "media/library/20261211-front-counter-weightloss-poster.jpg",
+    "credit": "Altmed Medical Center"
+   },
+   "chips": [
+    {
+     "text": "Appointments get priority",
+     "cue": "priority",
+     "tone": "accent"
+    }
+   ]
   },
   {
    "step": 3,
    "l1": "Have a seat.",
    "l2": "We'll call your name.",
    "vo": "Grab a seat in the waiting room until we call your name.",
-   "video": { "url": "media/library/20261211-waiting-chairs-front-desk.mp4", "credit": "Altmed Medical Center", "start": 0 },
-   "image": { "url": "media/library/20261211-waiting-room-plants.jpg", "credit": "Altmed Medical Center" }
+   "video": {
+    "url": "media/library/20261211-waiting-chairs-front-desk.mp4",
+    "credit": "Altmed Medical Center",
+    "start": 0
+   },
+   "image": {
+    "url": "media/library/20261211-waiting-room-plants.jpg",
+    "credit": "Altmed Medical Center"
+   }
   },
   {
    "step": 4,
    "l1": "Private exam room.",
    "l2": "Bring your questions.",
    "vo": "Then it's you and your provider in a private exam room. Bring your questions.",
-   "video": { "url": "media/library/20261211-exam-room-chairs-table.mp4", "credit": "Altmed Medical Center", "start": 0 },
-   "image": { "url": "media/library/20261211-exam-table-room.jpg", "credit": "Altmed Medical Center" },
-   "bubble": { "text": "What should I ask?", "cue": "questions" }
+   "video": {
+    "url": "media/library/20261211-exam-room-chairs-table.mp4",
+    "credit": "Altmed Medical Center",
+    "start": 0
+   },
+   "image": {
+    "url": "media/library/20261211-exam-table-room.jpg",
+    "credit": "Altmed Medical Center"
+   },
+   "bubble": {
+    "text": "What should I ask?",
+    "cue": "questions"
+   }
   }
  ],
  "end": {
@@ -69,5 +106,5 @@
    "Clinic door sign (media/library/20261211-door-sign-walkins.jpg): walk-in patients always welcome; patients with appointments are given priority"
   ]
  },
- "rev": 1
+ "rev": 2
 }
