@@ -1,0 +1,23 @@
+[
+ {
+  "scene": 1,
+  "source": "media/library/20261211-waiting-to-front-desk.mp4",
+  "id": null,
+  "credit": "Altmed Medical Center",
+  "rate": 1.0
+ },
+ {
+  "scene": 2,
+  "source": "media/library/20261211-waiting-chairs-front-desk.mp4",
+  "id": null,
+  "credit": "Altmed Medical Center",
+  "rate": 1.0
+ },
+ {
+  "scene": 3,
+  "source": "media/library/20261211-exam-room-chairs-table.mp4",
+  "id": null,
+  "credit": "Altmed Medical Center",
+  "rate": 1.0
+ }
+]
