@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-11-dot-physical-bring",
+ "date": "2026-12-11",
+ "kind": "carousel",
+ "theme": "dot",
+ "series": "DOT physical",
+ "source": "Source: FMCSA Medical Examination Report (MCSA-5875) · General info",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "DOT physical coming up?",
+   "sub": "Bring these 4 things.",
+   "photo": {
+    "src": "media/library/20261211-building-front-sign.jpg",
+    "credit": "Altmed Medical Center",
+    "focus": "50% 62%"
+   }
+  },
+  {
+   "kind": "point",
+   "n": 1,
+   "title": "Your driver's license",
+   "body": "The exam form asks for your license number and the state that issued it.",
+   "photo": {
+    "src": "media/library/20261211-front-counter-weightloss-poster.jpg",
+    "credit": "Altmed Medical Center",
+    "focus": "50% 60%"
+   }
+  },
+  {
+   "kind": "point",
+   "n": 2,
+   "title": "Your medication list",
+   "body": "Every prescription, over-the-counter medicine, supplement and herbal remedy, with the name and the dose.",
+   "photo": {
+    "src": "media/library/20261211-exam-room-desk-stool.jpg",
+    "credit": "Altmed Medical Center"
+   }
+  },
+  {
+   "kind": "point",
+   "n": 3,
+   "title": "Glasses, contacts or hearing aids",
+   "body": "Vision (20/40 in each eye) and hearing can be checked with or without them, so bring what you use.",
+   "photo": {
+    "video": "media/library/20261211-workstations-eye-chart.mp4",
+    "at": 10.5,
+    "credit": "Altmed Medical Center",
+    "focus": "100% 15%"
+   }
+  },
+  {
+   "kind": "point",
+   "n": 4,
+   "title": "Records for ongoing conditions",
+   "body": "The examiner reviews your health history and any medical records you have.",
+   "photo": {
+    "src": "media/library/20261211-exam-table-room.jpg",
+    "credit": "Altmed Medical Center"
+   }
+  },
+  {
+   "kind": "cta",
+   "title": "DOT physicals in Manassas",
+   "sub": "Walk in Mon–Fri, 9–5.",
+   "photo": {
+    "src": "media/library/20261211-waiting-room-plants.jpg",
+    "credit": "Altmed Medical Center",
+    "focus": "50% 55%"
+   }
+  }
+ ],
+ "post": {
+  "facebook": "DOT physical coming up? Bring these 4 things so your exam goes smoothly:\n\n1. Your driver's license (the form asks for your license number and issuing state)\n2. A list of every medication and supplement, with the name and dose\n3. Your glasses, contacts or hearing aids\n4. Records for any ongoing health conditions\n\nCDL drivers in Manassas and Prince William County: Altmed Medical Center does DOT physicals on a walk-in basis, Monday to Friday, 9 AM to 5 PM, at 8551 Rixlew Lane. Call (703) 361-4357 or book at altmedfirst.com.\n\nSave this and share it with a driver who has an exam coming up.\n\n#DOTPhysical #CDLDriver #Trucking #ManassasVA #AltmedMedicalCenter",
+  "instagram": "DOT physical coming up? Bring these 4 things 🚛 Swipe through and save this for your next exam.\n\nLicense · medication list with doses · glasses, contacts or hearing aids · records for ongoing conditions (FMCSA exam form).\n\nWalk-in DOT physicals in Manassas, VA for Prince William County drivers at Altmed Medical Center.\n\n#DOTPhysical #CDLDriver #Trucking #ManassasVA #AltmedMedicalCenter",
+  "tiktok": "DOT physical coming up? Bring these 4 things. #DOTPhysical #CDLDriver #Trucking #ManassasVA #AltmedMedicalCenter",
+  "tiktok_title": "What to bring to a DOT physical in Manassas VA",
+  "first_comment": "Drivers: what's the one thing you always forget to bring? 👇 Walk-in DOT physicals at Altmed Medical Center, 8551 Rixlew Lane, Manassas · (703) 361-4357",
+  "sources": [
+   "https://www.fmcsa.dot.gov/sites/fmcsa.dot.gov/files/2025-04/Medical%20Examination%20Report%20Form%20MCSA-5875%20508pdf.pdf"
+  ]
+ }
+}
