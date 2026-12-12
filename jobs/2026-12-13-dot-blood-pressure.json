@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-13-dot-blood-pressure",
+ "date": "2026-12-13",
+ "pillar": "DOT / CDL driver",
+ "theme": "dot",
+ "series": "DOT physical",
+ "steps": 0,
+ "source": "Source: FMCSA · General info, not medical advice",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "scenes": [
+  {
+   "l1": "DOT physical?",
+   "l2": "140/90 is the line.",
+   "vo": "DOT physical coming up? For blood pressure, 140 over 90 is the line.",
+   "video": {
+    "url": "media/library/20261211-workstations-eye-chart.mp4",
+    "credit": "Altmed Medical Center",
+    "start": 7.5
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1700832082200-af7deeb63d9b?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
+    "credit": "Photo: Immo Wegmann / Unsplash"
+   },
+   "chips": [
+    {"text": "FMCSA rule", "cue": "blood", "tone": "accent"}
+   ]
+  },
+  {
+   "l1": "Under 140/90?",
+   "l2": "Up to a 2-year card.",
+   "vo": "Under 140 over 90, you can be certified for up to two years.",
+   "video": {"query": "semi truck highway"},
+   "image": {
+    "url": "https://images.unsplash.com/photo-1794393457147-f716fd79546c?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
+    "credit": "Photo: proudlyswazi / Unsplash"
+   },
+   "chips": [
+    {"text": "Up to 2 years", "cue": "two", "tone": "green"}
+   ]
+  },
+  {
+   "l1": "140–159 / 90–99",
+   "l2": "1-year card.",
+   "vo": "From 140 to 159 over 90 to 99, it's a one-year card.",
+   "video": {"query": "blood pressure cuff arm"},
+   "image": {
+    "url": "https://images.unsplash.com/photo-1631815584191-0ed1723f0ead?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
+    "credit": "Photo: CDC / Unsplash"
+   },
+   "big": {"text": "1 year", "sub": "Stage 1", "cue": "one"}
+  },
+  {
+   "l1": "160–179 / 100–109",
+   "l2": "3 months, one time.",
+   "vo": "From 160 to 179 over 100 to 109, it's a one-time, three-month card.",
+   "video": {"query": "doctor measuring blood pressure"},
+   "image": {
+    "url": "https://images.unsplash.com/photo-1631815587646-b85a1bb027e1?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
+    "credit": "Photo: CDC / Unsplash"
+   },
+   "chips": [
+    {"text": "3 months", "cue": "three", "tone": "accent"},
+    {"text": "One time only", "cue": "card", "tone": "red"}
+   ]
+  },
+  {
+   "l1": "180/110 or higher?",
+   "l2": "Not certified.",
+   "vo": "At 180 over 110 or higher, you're disqualified until it comes down.",
+   "video": {"query": "truck parked parking lot"},
+   "image": {
+    "url": "https://images.unsplash.com/photo-1734903251828-b8d4c0423e56?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
+    "credit": "Photo: Zoshua Colah / Unsplash"
+   },
+   "stamp": {"text": "Disqualified", "cue": "disqualified", "tone": "red"}
+  }
+ ],
+ "end": {
+  "l1": "Know your number.",
+  "l2": "DOT physicals in Manassas.",
+  "cta": "Walk-ins welcome Mon–Fri",
+  "vo": "Altmed Medical Center in Manassas does DOT physicals. Walk in on weekdays."
+ },
+ "post": {
+  "facebook": "DOT physical coming up? For blood pressure, 140/90 is the line. Here's how FMCSA guidance ties your reading to your medical card:\n\n• Under 140/90: certified for up to 2 years\n• 140–159 / 90–99: 1-year card\n• 160–179 / 100–109: one-time 3-month card\n• 180/110 or higher: disqualified until it comes down\n\nOn treatment for high blood pressure? Expect at least yearly certification.\n\nAltmed Medical Center does DOT physicals for drivers in Manassas, VA and across Prince William County. Walk in Monday to Friday, 9 AM to 5 PM, call (703) 361-4357 or book at altmedfirst.com.\n\nShare this with a driver who has a physical coming up.\n\n#DOTPhysical #CDLDriver #ManassasVA #PrinceWilliamCounty #AltmedMedicalCenter",
+  "instagram": "DOT physical? 140/90 is the blood pressure line. 🚛\n\nUnder 140/90: up to a 2-year card · 140–159/90–99: 1 year · 160–179/100–109: one-time 3 months · 180/110+: disqualified until it comes down (FMCSA).\n\nSave this before your next DOT physical. DOT physicals in Manassas, VA at Altmed Medical Center, serving Prince William County. Walk-ins welcome Mon–Fri.\n\n#DOTPhysical #CDLDriver #ManassasVA #PrinceWilliamCounty #AltmedMedicalCenter",
+  "tiktok": "140/90 is the DOT physical blood pressure line. Here's what each reading means for your medical card. #DOTPhysical #CDLDriver #ManassasVA #TruckDriver #AltmedMedicalCenter",
+  "tiktok_title": "DOT physical blood pressure rules, Manassas VA",
+  "first_comment": "Drivers: 1-year card or 2-year card, which one did you get last time? 👇 DOT physicals at Altmed Medical Center, 8551 Rixlew Lane, Manassas · (703) 361-4357",
+  "google_business": "Have a DOT physical coming up? FMCSA guidance links blood pressure to how long your medical card lasts. Under 140/90, a driver can be certified for up to 2 years. A reading of 140–159/90–99 means a 1-year card, 160–179/100–109 means a one-time 3-month card, and 180/110 or higher means disqualification until it comes down. Drivers treated for high blood pressure should expect at least yearly certification. Altmed Medical Center offers DOT physicals for Manassas and Prince William County at 8551 Rixlew Lane. Walk in Monday to Friday, 9 AM to 5 PM, call (703) 361-4357 or book at altmedfirst.com.",
+  "sources": [
+   "https://www.fmcsa.dot.gov/faq/what-effect-driver-certification-based-fmcsa-hypertension-stages",
+   "https://www.fmcsa.dot.gov/regulations/medical/section-ss-39141b6-driver-safety-health-medical-requirements",
+   "https://altmedfirst.com/services"
+  ]
+ }
+}
