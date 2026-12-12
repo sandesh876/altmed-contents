@@ -1,8 +1,17 @@
 {
- "status": "scheduled",
+ "status": "sent",
  "secure_url": "https://raw.githubusercontent.com/sandesh876/altmed-contents/main/videos/2026-12-12-your-first-visit/reel.mp4",
- "scheduled": {"facebook": "6b1b7e74f8a960ad80e9ca36", "instagram": "6b1b7e7404d05f6a736da6f8", "tiktok": "6b1b7e75623bb2854048abc2"},
+ "scheduled": {
+  "facebook": "6b1b7e74f8a960ad80e9ca36",
+  "instagram": "6b1b7e7404d05f6a736da6f8",
+  "tiktok": "6b1b7e75623bb2854048abc2"
+ },
  "drafts": {},
  "instagram_scheduling": "notification (reminder: Mina posts it in the Instagram app)",
- "due": {"facebook": "2026-12-12T05:45:00-05:00", "instagram": "2026-12-12T05:45:00-05:00", "tiktok": "2026-12-12T05:45:00-05:00"}
+ "due": {
+  "facebook": "2026-12-12T05:45:00-05:00",
+  "instagram": "2026-12-12T05:45:00-05:00",
+  "tiktok": "2026-12-12T05:45:00-05:00"
+ },
+ "reel_removed": "2026-12-12: all posts sent (Instagram posted by Mina from the app at 10:56 UTC); reel removed"
 }

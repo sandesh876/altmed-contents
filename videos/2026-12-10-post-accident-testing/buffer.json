@@ -17,5 +17,6 @@
   "instagram": "2026-12-10T18:30:00-05:00",
   "tiktok": "2026-12-10T18:30:00-05:00"
  },
- "reel_removed": "2026-12-11: all posts show as sent in Buffer"
+ "reel_removed": "2026-12-11: all posts show as sent in Buffer",
+ "reel_removed_2026_12_12": "removed again after the render action re-rendered it on Dec 12"
 }

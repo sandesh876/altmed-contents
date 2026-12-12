@@ -1,5 +1,5 @@
 {
- "status": "scheduled",
+ "status": "sent",
  "secure_url": "https://raw.githubusercontent.com/sandesh876/altmed-contents/main/videos/2026-12-11-urgent-care-or-er/reel.mp4",
  "scheduled": {
   "facebook": "6b1a8e75935275a1fa28d9d1",
@@ -18,5 +18,6 @@
  },
  "instagram_scheduling": "notification (reminder: Mina posts in the Instagram app)",
  "note": "Rescheduled Dec 11 (NPT) at Mina's request to 4:30 PM Kathmandu / 5:45 AM Eastern; Instagram switched to a reminder.",
- "note_cleanup": "2026-12-11 run: all 3 posts show as sent, but the Instagram one was a reminder due 10:45 UTC, under an hour before this run; reel kept so Mina can still post it from the Buffer app. Remove on the next run."
+ "note_cleanup": "2026-12-11 run: all 3 posts show as sent, but the Instagram one was a reminder due 10:45 UTC, under an hour before this run; reel kept so Mina can still post it from the Buffer app. Remove on the next run.",
+ "reel_removed": "2026-12-12: all posts sent; reel removed"
 }

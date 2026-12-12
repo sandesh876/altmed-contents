@@ -1,0 +1,9 @@
+{
+ "status": "scheduled",
+ "secure_url": "https://raw.githubusercontent.com/sandesh876/altmed-contents/main/videos/2026-12-13-dot-blood-pressure/reel.mp4",
+ "scheduled": {"facebook": "6b1d3299bc9ba00e326206b0", "instagram": "6b1d32a2669944ad5fce134d", "tiktok": "6b1d32a3f30f22d706c1e926"},
+ "drafts": {},
+ "instagram_scheduling": "notification (reminder: Mina posts it in the Instagram app)",
+ "instagram_geolocation": {"id": "301293043333997", "text": "Altmed Medical Center"},
+ "due": {"facebook": "2026-12-13T05:45:00-05:00", "instagram": "2026-12-13T05:45:00-05:00", "tiktok": "2026-12-13T05:45:00-05:00"}
+}
