@@ -16,64 +16,93 @@
    "video": {
     "url": "media/library/20261211-workstations-eye-chart.mp4",
     "credit": "Altmed Medical Center",
-    "start": 7.5
+    "start": 8.5
    },
    "image": {
     "url": "https://images.unsplash.com/photo-1700832082200-af7deeb63d9b?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
     "credit": "Photo: Immo Wegmann / Unsplash"
    },
    "chips": [
-    {"text": "FMCSA rule", "cue": "blood", "tone": "accent"}
+    {
+     "text": "FMCSA rule",
+     "cue": "blood",
+     "tone": "accent"
+    }
    ]
   },
   {
    "l1": "Under 140/90?",
    "l2": "Up to a 2-year card.",
    "vo": "Under 140 over 90, you can be certified for up to two years.",
-   "video": {"query": "semi truck highway"},
+   "video": {
+    "query": "semi truck highway"
+   },
    "image": {
     "url": "https://images.unsplash.com/photo-1794393457147-f716fd79546c?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
     "credit": "Photo: proudlyswazi / Unsplash"
    },
    "chips": [
-    {"text": "Up to 2 years", "cue": "two", "tone": "green"}
+    {
+     "text": "Up to 2 years",
+     "cue": "two",
+     "tone": "green"
+    }
    ]
   },
   {
    "l1": "140–159 / 90–99",
    "l2": "1-year card.",
-   "vo": "From 140 to 159 over 90 to 99, it's a one-year card.",
-   "video": {"query": "blood pressure cuff arm"},
+   "vo": "140 to 159 over 90 to 99? That's a one-year card.",
+   "video": {
+    "query": "blood pressure cuff arm"
+   },
    "image": {
     "url": "https://images.unsplash.com/photo-1631815584191-0ed1723f0ead?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
     "credit": "Photo: CDC / Unsplash"
    },
-   "big": {"text": "1 year", "sub": "Stage 1", "cue": "one"}
+   "big": {
+    "text": "1 year",
+    "sub": "Stage 1",
+    "cue": "one"
+   }
   },
   {
    "l1": "160–179 / 100–109",
    "l2": "3 months, one time.",
-   "vo": "From 160 to 179 over 100 to 109, it's a one-time, three-month card.",
-   "video": {"query": "doctor measuring blood pressure"},
+   "vo": "160 to 179 over 100 to 109? A one-time, three-month card.",
+   "video": {
+    "query": "doctor measuring blood pressure"
+   },
    "image": {
     "url": "https://images.unsplash.com/photo-1631815587646-b85a1bb027e1?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
     "credit": "Photo: CDC / Unsplash"
    },
    "chips": [
-    {"text": "3 months", "cue": "three", "tone": "accent"},
-    {"text": "One time only", "cue": "card", "tone": "red"}
+    {
+     "text": "3 months",
+     "cue": "three",
+     "tone": "accent"
+    },
+    {
+     "text": "One time only",
+     "cue": "card",
+     "tone": "red"
+    }
    ]
   },
   {
    "l1": "180/110 or higher?",
    "l2": "Not certified.",
    "vo": "At 180 over 110 or higher, you're disqualified until it comes down.",
-   "video": {"query": "truck parked parking lot"},
    "image": {
     "url": "https://images.unsplash.com/photo-1734903251828-b8d4c0423e56?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1080",
     "credit": "Photo: Zoshua Colah / Unsplash"
    },
-   "stamp": {"text": "Disqualified", "cue": "disqualified", "tone": "red"}
+   "stamp": {
+    "text": "Disqualified",
+    "cue": "disqualified",
+    "tone": "red"
+   }
   }
  ],
  "end": {
@@ -94,5 +123,6 @@
    "https://www.fmcsa.dot.gov/regulations/medical/section-ss-39141b6-driver-safety-health-medical-requirements",
    "https://altmedfirst.com/services"
   ]
- }
+ },
+ "rev": 2
 }
