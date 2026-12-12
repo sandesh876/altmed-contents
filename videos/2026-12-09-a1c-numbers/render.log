@@ -1,16 +1,16 @@
-[0;93m2026-12-10 11:27:48.033793114 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-12 11:28:35.179939076 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 clip keys: PIXABAY set / PEXELS missing
 pixabay: searching 'blood sugar test'
 pixabay: 50 hits for 'blood sugar test'
 pixabay: picked 143379 tags='medical, laboratory, laboratory-technician, healthcare, healthcare-worker, test-tube, blood-sample, specimen, sample, glove, protective-clothing, clipboard, writing, vial, blood, clinical, diagnosis, analysis, research, sterile'
 pixabay: searching 'healthy breakfast'
 pixabay: 50 hits for 'healthy breakfast'
-pixabay: picked 238823 tags='coffee, bread, fruit, breakfast, food, healthy, cup, table, delicious, biscuits'
+pixabay: picked 262611 tags='milk, drink, food, breakfast, glass, healthy, sweet, fresh, coffee'
 pixabay: searching 'blood sample laboratory'
 pixabay: 50 hits for 'blood sample laboratory'
 pixabay: picked 144023 tags='medical laboratory, laboratory analyzer, diagnostic equipment, blood test, blood sample, test tube, gloved hand, blue glove, medical device, clinical laboratory, healthcare, diagnosis, laboratory testing, sample analysis, screen, touchscreen, laboratory technician, science, medicine, hospital'
 pixabay: searching 'laboratory test tube'
 pixabay: 50 hits for 'laboratory test tube'
-pixabay: picked 76396 tags='laboratory, test-tube, microtube, sample, specimen, rack, glove, scientist, research, analysis, diagnostic, medical, biotechnology, chemistry, equipment, sterile, close-up, handling, blue, yellow, sample-preparation'
+pixabay: picked 197489 tags='woman, scientist, chemist, laboratory, chemistry, experiment, research, flask, red liquid, test tube, safety glasses, lab coat, examining, liquid, laboratory equipment, analysis, biotechnology, medicine, note taking'
 {"id": "2026-12-09-a1c-numbers", "seconds": 28.4, "scenes": 5}
 checks -18.3 28.5 True
